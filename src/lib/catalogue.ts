@@ -10,6 +10,7 @@ import {
   ADVENT_TPT_URL,
   CURSIVE_AMAZON_URL,
   CURSIVE_TPT_URL,
+  ROMANS_AMAZON_URL,
   ROMANS_TPT_URL,
 } from "@/lib/products";
 
@@ -147,6 +148,8 @@ export const PRODUCTS: Product[] = [
       "A 35-day scripture journey through Romans 12 and 13 (KJV). Read a verse, trace it in dotted cursive, write it on your own, color rose-framed pages and reflect on a question.",
     details: ["4 pages per day", "Great for Bible study & quiet time"],
     tptUrl: ROMANS_TPT_URL,
+    amazonUrl: ROMANS_AMAZON_URL,
+    amazonPrice: "$9.99",
   },
 
   // ── Argument writing ──────────────────────────────────────────────────
