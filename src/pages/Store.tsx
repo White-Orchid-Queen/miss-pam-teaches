@@ -198,7 +198,7 @@ const NeonValeCharacters = () => (
     <figcaption className="p-5 md:p-8 text-center">
       <h3 className="text-2xl md:text-3xl font-bold text-primary">Neon Vale</h3>
       <p className="mt-2 text-lg text-slate-600">
-        Future Neon Vale characters and stories will be published in 2027.
+        New Neon Vale characters and stories are in the works for 2027.
       </p>
     </figcaption>
   </figure>
