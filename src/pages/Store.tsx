@@ -40,7 +40,7 @@ const useCatalogueSchema = () => {
           "@type": "Product",
           name: p.title,
           description: p.blurb,
-          image: `${SITE}/store/${p.id}.webp`,
+          image: p.coverUrl ?? `${SITE}/store/${p.id}.webp`,
           brand: { "@type": "Brand", name: "Miss Pam Teaches" },
           offers: {
             "@type": "Offer",
@@ -73,13 +73,13 @@ const ProductCard = ({ product }: { product: Product }) => {
         aria-label={`${product.title} on Teachers Pay Teachers`}
       >
         <img
-          src={`/store/${product.id}.webp`}
+          src={product.coverUrl ?? `/store/${product.id}.webp`}
           alt={`Cover of ${product.title}`}
           loading="lazy"
           decoding="async"
           width={560}
           height={725}
-          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+          className={`w-full h-full ${product.coverUrl ? "object-contain" : "object-cover"} transition-transform duration-300 group-hover:scale-[1.03]`}
         />
         {product.badge && (
           <span className="absolute top-3 left-3 rounded-full bg-[hsl(var(--academic-gold))] text-slate-900 text-xs font-bold px-3 py-1 shadow">
@@ -181,6 +181,29 @@ const ProductCard = ({ product }: { product: Product }) => {
   );
 };
 
+const NeonValeCharacters = () => (
+  <figure
+    id="neon-vale"
+    className="scroll-mt-36 mt-10 rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden"
+  >
+    <img
+      src="/store/neon-vale-characters.webp"
+      alt="Neon Vale characters: Nova, Pip, Jolt, Bolt, Flora, Nectar, Flicker and Prism"
+      loading="lazy"
+      decoding="async"
+      width={1774}
+      height={887}
+      className="w-full h-auto"
+    />
+    <figcaption className="p-5 md:p-8 text-center">
+      <h3 className="text-2xl md:text-3xl font-bold text-primary">Neon Vale</h3>
+      <p className="mt-2 text-lg text-slate-600">
+        New Neon Vale characters and stories are in the works for 2027.
+      </p>
+    </figcaption>
+  </figure>
+);
+
 const CategorySection = ({ category }: { category: Category }) => {
   const items = PRODUCTS.filter((p) => p.category === category.id);
   if (!items.length) return null;
@@ -197,6 +220,7 @@ const CategorySection = ({ category }: { category: Category }) => {
           <ProductCard key={p.id} product={p} />
         ))}
       </div>
+      {category.id === "creative" && <NeonValeCharacters />}
     </section>
   );
 };

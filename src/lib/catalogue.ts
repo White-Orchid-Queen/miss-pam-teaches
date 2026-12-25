@@ -42,6 +42,8 @@ export interface Category {
 export interface Product {
   /** TPT product number; also the cover image name in public/store/. */
   id: string;
+  /** Square TPT thumbnail to show instead of the local cover image. */
+  coverUrl?: string;
   title: string;
   category: CategoryId;
   grades: string;
@@ -203,11 +205,13 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "18184645",
+    coverUrl:
+      "https://ecdn.teacherspayteachers.com/thumbitem/Sci-Fi-Creative-Writing-Prompt-Dialogue-Nova-Pip-Ninety-Seconds-to-Dock-18184645-1797249745/original-18184645-1.jpg",
     title: "Nova & Pip: Ninety Seconds to Dock (Neon Vale Sci-Fi Prompt)",
     category: "creative",
     grades: "Grades 6–12",
     price: "$3.00",
-    pages: 8,
+    pages: 12,
     duration: "2 days",
     blurb:
       "A damaged passenger ship, a child who needs help and an engine running out of time. Students write dialogue alongside Nova, a super-intelligent robot, and Pip, her robot dog.",
