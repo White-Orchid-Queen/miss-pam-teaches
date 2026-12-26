@@ -79,7 +79,7 @@ const ProductCard = ({ product }: { product: Product }) => {
           decoding="async"
           width={560}
           height={725}
-          className={`w-full h-full ${product.coverUrl ? "object-contain" : "object-cover"} transition-transform duration-300 group-hover:scale-[1.03]`}
+          className={`w-full h-full ${product.coverUrl || product.squareCover ? "object-contain" : "object-cover"} transition-transform duration-300 group-hover:scale-[1.03]`}
         />
         {product.badge && (
           <span className="absolute top-3 left-3 rounded-full bg-[hsl(var(--academic-gold))] text-slate-900 text-xs font-bold px-3 py-1 shadow">
@@ -146,6 +146,20 @@ const ProductCard = ({ product }: { product: Product }) => {
               </li>
             ))}
           </ul>
+        )}
+
+        {product.qrImage && (
+          <figure className="flex flex-col items-center">
+            <img
+              src={product.qrImage}
+              alt={`QR code for ${product.title} on Teachers Pay Teachers`}
+              loading="lazy"
+              width={128}
+              height={128}
+              className="w-32 h-32"
+            />
+            <figcaption className="text-xs text-slate-500">Scan to open on TPT</figcaption>
+          </figure>
         )}
 
         <div className="mt-auto pt-3 flex flex-col gap-2">

@@ -30,6 +30,7 @@ export type CategoryId =
   | "argument"
   | "creative"
   | "novels"
+  | "florida"
   | "math"
   | "free";
 
@@ -66,6 +67,10 @@ export interface Product {
   /** Other Amazon editions, shown under the Amazon button. */
   amazonNote?: string;
   badge?: string;
+  /** The cover in public/store/ is square rather than page-shaped. */
+  squareCover?: boolean;
+  /** QR code that opens the TPT listing, shown on the card. */
+  qrImage?: string;
 }
 
 export const CATEGORIES: Category[] = [
@@ -94,6 +99,12 @@ export const CATEGORIES: Category[] = [
       "No-prep study guides for classic literature, with vocabulary, comprehension and writing that asks students to think.",
   },
   {
+    id: "florida",
+    title: "Florida Algebra 1 EOC Review",
+    blurb:
+      "Short B.E.S.T. coaching lessons and two full practice tests, with answer keys. Click a card, or scan its code with a phone. An independent resource, not endorsed by the Florida Department of Education.",
+  },
+  {
     id: "math",
     title: "Math & SAT Prep",
     blurb:
@@ -107,6 +118,76 @@ export const CATEGORIES: Category[] = [
 ];
 
 export const PRODUCTS: Product[] = [
+  {
+    id: "18975481",
+    title: "Free Sample Lesson: Exponent Rules",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "Free",
+    pages: 7,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975481.png",
+    blurb:
+      "Try one full Florida Algebra 1 lesson: coach box, worked example, coached questions, 8 practice questions and an answer key.",
+    tptUrl: `${TPT}-18975481`,
+  },
+  {
+    id: "18975271",
+    title: "Florida Algebra 1 EOC Review Part 1: Expressions, Functions and Data",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$7.00",
+    pages: 42,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975271.png",
+    blurb:
+      "8 short coaching lessons on exponents, radicals, formulas, functions, data displays and two-way tables.",
+    tptUrl: `${TPT}-18975271`,
+  },
+  {
+    id: "18975318",
+    title: "Florida Algebra 1 EOC Review Part 2: Linear Equations and Systems",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$7.00",
+    pages: 47,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975318.png",
+    blurb:
+      "9 short coaching lessons on equations, slope, writing lines, inequalities, systems and lines of fit.",
+    tptUrl: `${TPT}-18975318`,
+  },
+  {
+    id: "18975339",
+    title: "Florida Algebra 1 EOC Review Part 3: Quadratics and Exponentials",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$7.00",
+    pages: 51,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975339.png",
+    blurb:
+      "10 short coaching lessons on polynomials, factoring, quadratics, absolute value, exponentials and interest.",
+    tptUrl: `${TPT}-18975339`,
+  },
+  {
+    id: "18975372",
+    title: "Florida Algebra 1 EOC Practice Tests: 2 Full Tests with Answer Keys",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$5.00",
+    pages: 26,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975372.png",
+    blurb:
+      "Two 45-question practice tests. The answer key names the lesson to review beside every answer.",
+    tptUrl: `${TPT}-18975372`,
+  },
   // ── Handwriting & coloring ────────────────────────────────────────────
   {
     id: "18369808",
