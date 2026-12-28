@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { GraduationCap, Menu, X } from "lucide-react";
+import { GraduationCap, Lock, Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
@@ -449,6 +449,16 @@ export const Footer = () => {
           </Link>
           <a href="/sitemap.xml" className="hover:text-white transition-colors">
             Sitemap
+          </a>
+          <a
+            href="https://miss-pam-convention-studio.luxesmile3.chatgpt.site/#gallery"
+            target="_blank"
+            rel="noopener noreferrer nofollow"
+            aria-label="Private Marketing Studio (opens in a new tab)"
+            title="Private Marketing Studio"
+            className="inline-flex items-center justify-center -my-2 p-2 rounded-md hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-white transition-colors"
+          >
+            <Lock size={16} aria-hidden="true" />
           </a>
         </div>
       </div>
