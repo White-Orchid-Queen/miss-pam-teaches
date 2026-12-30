@@ -199,6 +199,17 @@ const ProductCard = ({ product }: { product: Product }) => {
   );
 };
 
+const SENTINEL_TEAMS = [
+  { icon: "🚗", name: "Transportation", text: "Nova and Pip keep the flying cars safe and running." },
+  { icon: "⚡", name: "Power Grid (coming soon)", text: "Jolt and Bolt manage the city's power." },
+  { icon: "🌿", name: "Living City", text: "Flora and Nectar watch over bio-fluctuations, plants and animals." },
+  {
+    icon: "🌀",
+    name: "The Black Hole",
+    text: "Prism lives within it. Her assistant, Flicker, carries messages between the beings inside and outside.",
+  },
+];
+
 const NeonValeCharacters = () => (
   <figure
     id="neon-vale"
@@ -216,7 +227,22 @@ const NeonValeCharacters = () => (
     <figcaption className="p-5 md:p-8 text-center">
       <h3 className="text-2xl md:text-3xl font-bold text-primary">Neon Vale</h3>
       <p className="mt-2 text-lg text-slate-600">
-        New Neon Vale characters and stories are in the works for 2027.
+        A futuristic city protected by AI Sentinels.
+      </p>
+      <dl className="mt-6 grid gap-4 sm:grid-cols-2 text-left">
+        {SENTINEL_TEAMS.map((t) => (
+          <div key={t.name} className="rounded-xl bg-slate-50 border border-slate-200 p-4">
+            <dt className="font-bold text-primary">
+              <span aria-hidden="true">{t.icon} </span>
+              {t.name}
+            </dt>
+            <dd className="mt-1 text-slate-600">{t.text}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="mt-6 text-lg font-semibold text-primary">Which team would you join?</p>
+      <p className="mt-1 text-lg text-slate-600">
+        New stories and creative writing are in the works for 2027.
       </p>
     </figcaption>
   </figure>
