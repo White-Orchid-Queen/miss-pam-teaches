@@ -7,7 +7,7 @@ import { Search, BookOpen, Compass } from "lucide-react";
 const Tutoring = () => {
   useSEO(
     "Private Tutoring for Grades 4-11 | Miss Pam Teaches",
-    "One-on-one tutoring in reading, writing, math, and test prep for grades 4-11. Online and in-person sessions with 14+ years of teaching experience.",
+    "One-on-one tutoring in reading, writing, math, and test prep for grades 4-11. Online and in-person sessions with almost 15 years of teaching experience.",
   );
 
   const steps = [

@@ -185,7 +185,7 @@ const ProductCard = ({ product }: { product: Product }) => {
               onClick={() => logClick("Amazon", product.title)}
               className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-amber-400 bg-amber-50 text-amber-900 font-semibold px-4 py-2.5 text-sm hover:bg-amber-100 transition-colors"
             >
-              Paperback on Amazon
+              {product.amazonFormat ?? "Paperback"} on Amazon
               {product.amazonPrice && ` · ${product.amazonPrice}`}
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
             </a>
@@ -274,8 +274,8 @@ const Store = () => {
           </h1>
           <p className="mt-6 text-lg md:text-xl text-slate-600 leading-relaxed">
             Cursive workbooks, novel studies, writing programs and SAT math practice,
-            built by a tutor with 13 years of experience. Get the printable PDF on
-            Teachers Pay Teachers, or {amazonCount} titles as paperbacks on Amazon.
+            built by a tutor with almost 15 years of experience. Get printable PDFs on
+            Teachers Pay Teachers, and {amazonCount} titles on Amazon.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
             <a

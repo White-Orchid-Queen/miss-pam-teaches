@@ -67,7 +67,7 @@ const SatPrep = () => {
               SAT Math Prep That Starts With a Diagnostic
             </h1>
             <p className="text-xl md:text-2xl text-foreground/80 max-w-3xl mx-auto leading-relaxed font-medium mb-10">
-              Personalized Digital SAT Math tutoring with Miss Pam, 12 years of
+              Personalized Digital SAT Math tutoring with Miss Pam, almost 15 years of
               experience.
             </p>
             <Link to="/book-consultation">
