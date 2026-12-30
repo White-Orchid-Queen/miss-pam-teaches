@@ -136,6 +136,21 @@ export const PRODUCTS: Product[] = [
     tptUrl: `${TPT}-18975481`,
   },
   {
+    id: "18975413",
+    title: "Florida Algebra 1 EOC Review Complete Bundle: Lessons, Practice Tests & Plan",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$19.99",
+    pages: 167,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975413.png",
+    blurb:
+      "Everything in one download: all 27 coaching lessons from Parts 1, 2 and 3, both full practice tests with answer keys, and a 3-month plan.",
+    details: ["Parts 1, 2 & 3 + 2 practice tests", "3-month study plan"],
+    tptUrl: `${TPT}-18975413`,
+  },
+  {
     id: "18975271",
     title: "Florida Algebra 1 EOC Review Part 1: Expressions, Functions and Data",
     category: "florida",
