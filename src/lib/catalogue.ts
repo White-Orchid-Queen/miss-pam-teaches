@@ -432,6 +432,30 @@ export const PRODUCTS: Product[] = [
     details: ["Life science: cell parts & functions", "Creative writing assignment"],
     tptUrl: `${TPT}Story-Science-The-Cell-City-7th-Grade-Life-Science-Cell-Parts-Functions-16826460`,
   },
+  {
+    id: "18950098",
+    title: "The Broken Clay Tablet: Ancient Mesopotamia Writing Mystery",
+    category: "creative",
+    grades: "Grade 5",
+    price: "$2.50",
+    pages: 7,
+    blurb:
+      "A historical fiction writing mystery set in ancient Mesopotamia, pairing creative writing with world history.",
+    details: ["Historical fiction writing", "World history"],
+    tptUrl: `${TPT}The-Broken-Clay-Tablet-Ancient-Mesopotamia-Writing-Mystery-5th-Grade-18950098`,
+  },
+  {
+    id: "18950152",
+    title: "The Vanishing Cargo: Silk Roads Writing Mystery",
+    category: "creative",
+    grades: "Grade 6",
+    price: "$2.50",
+    pages: 6,
+    blurb:
+      "A historical fiction writing mystery set along the Silk Roads, pairing creative writing with world history.",
+    details: ["Historical fiction writing", "World history"],
+    tptUrl: `${TPT}The-Vanishing-Cargo-Silk-Roads-Writing-Mystery-6th-Grade-18950152`,
+  },
 
   // ── Novel studies & reading ───────────────────────────────────────────
   {
@@ -534,6 +558,20 @@ export const PRODUCTS: Product[] = [
     blurb:
       "High-interest nonfiction passages that pull in even reluctant readers while building real comprehension skills.",
     tptUrl: `${TPT}Tornadoes-Hurricanes-Natural-Disasters-Nonfiction-Comprehension-3-4-5-Grades-16008513`,
+  },
+  {
+    id: "18920428",
+    title: "Because of Winn-Dixie Reading Guide: Vocabulary & Sentence Writing",
+    category: "novels",
+    grades: "Grades 3–5",
+    price: "$3.00",
+    pages: 51,
+    answerKey: true,
+    squareCover: true,
+    duration: "10 weeks",
+    blurb:
+      "Ten weeks of homework to go with the novel: vocabulary in story sentences, story questions and a short writing response each week, with sentence starters.",
+    tptUrl: `${TPT}Because-of-Winn-Dixie-Reading-Guide-Vocabulary-and-Sentence-Writing-Homework-18920428`,
   },
 
   // ── Math & SAT ────────────────────────────────────────────────────────
