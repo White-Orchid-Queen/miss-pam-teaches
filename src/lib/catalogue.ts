@@ -29,6 +29,7 @@ export type CategoryId =
   | "handwriting"
   | "argument"
   | "creative"
+  | "silkroads"
   | "novels"
   | "florida"
   | "math"
@@ -94,6 +95,12 @@ export const CATEGORIES: Category[] = [
     title: "Creative Writing",
     blurb:
       "Story-driven prompts and multi-week adventures that teach real craft: suspense, dialogue, worldbuilding and more.",
+  },
+  {
+    id: "silkroads",
+    title: "Silk Roads Mysteries",
+    blurb:
+      "History mysteries set along the Silk Roads. Try a free case, solve one with puzzles, take the five-case collection or write your own.",
   },
   {
     id: "novels",
@@ -459,15 +466,59 @@ export const PRODUCTS: Product[] = [
     details: ["Historical fiction writing", "World history"],
     tptUrl: `${TPT}The-Broken-Clay-Tablet-Ancient-Mesopotamia-Writing-Mystery-5th-Grade-18950098`,
   },
+
+  // ── Silk Roads mysteries ──────────────────────────────────────────────
+  {
+    id: "19046747",
+    title: "The Silent Bell: Free Silk Roads Mystery Sample",
+    category: "silkroads",
+    grades: "Grades 5–8",
+    price: "Free",
+    pages: 8,
+    answerKey: true,
+    squareCover: true,
+    blurb:
+      "A camel is missing and nobody heard her go. Try one case free, with questions, story math and a page to write the ending.",
+    details: ["Reading mystery", "Story math and writing"],
+    tptUrl: `${TPT}The-Silent-Bell-Free-Silk-Roads-Mystery-Reading-Sample-19046747`,
+  },
+  {
+    id: "19046670",
+    title: "The Vanishing Cargo: Solve the Mystery",
+    category: "silkroads",
+    grades: "Grades 5–8",
+    price: "$4.00",
+    pages: 16,
+    answerKey: true,
+    squareCover: true,
+    blurb:
+      "Twelve bundles of silk left and only nine arrived. Read the story, weigh three clues, solve five puzzles and write what happens next.",
+    details: ["Story and five puzzles", "Close reading and writing"],
+    tptUrl: `${TPT}The-Vanishing-Cargo-Solve-the-Mystery-Story-Puzzles-19046670`,
+  },
+  {
+    id: "19046550",
+    title: "Silk Roads Mystery Collection: 5 Cases",
+    category: "silkroads",
+    grades: "Grades 5–8",
+    price: "$8.50",
+    pages: 37,
+    answerKey: true,
+    squareCover: true,
+    blurb:
+      "Five mystery stories with questions, story math and writing pages, plus five puzzles with the first case.",
+    details: ["Five mystery stories", "Puzzles and writing"],
+    tptUrl: `${TPT}Silk-Roads-Mystery-Collection-5-Cases-Puzzles-Writing-19046550`,
+  },
   {
     id: "18950152",
-    title: "The Vanishing Cargo: Silk Roads Writing Mystery",
-    category: "creative",
+    title: "The Vanishing Cargo: Write the Mystery",
+    category: "silkroads",
     grades: "Grade 6",
     price: "$2.50",
     pages: 6,
     blurb:
-      "A historical fiction writing mystery set along the Silk Roads, pairing creative writing with world history.",
+      "A writing lesson set along the Silk Roads. Students create a character, weigh the evidence and write their own historical mystery.",
     details: ["Historical fiction writing", "World history"],
     tptUrl: `${TPT}The-Vanishing-Cargo-Silk-Roads-Writing-Mystery-6th-Grade-18950152`,
   },
