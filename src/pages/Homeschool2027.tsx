@@ -199,7 +199,7 @@ const Homeschool2027 = () => {
           <section className="mt-12 rounded-2xl bg-amber-50 p-7">
             <h2 className="text-2xl font-bold text-primary">Hi, I'm Miss Pam.</h2>
             <p className="mt-3 text-lg leading-relaxed text-slate-700">
-              I've tutored for 14 years in math, reading, writing and debate, and
+              I've tutored for almost 15 years in math, reading, writing and debate, and
               I coach STOA speech and debate.
             </p>
             <p className="mt-3 text-lg leading-relaxed text-slate-700">

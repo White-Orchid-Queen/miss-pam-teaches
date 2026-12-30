@@ -295,7 +295,7 @@ export const Section4 = () => {
             </h2>
             <p className="text-xl text-foreground/80 leading-relaxed">
               Every session builds reading, writing, or math from the inside out
-              — so your student improves in every class, not just one. 13 years
+              — so your student improves in every class, not just one. Almost 15 years
               of private tutoring experience. Real skills. Real results.
             </p>
           </div>
@@ -354,7 +354,7 @@ export const Section6 = () => {
         </h2>
         <p className="text-xl text-foreground/80 leading-relaxed mb-10">
           Miss Pam works with a small number of highly motivated families using
-          a structured reading and writing system built over 13 years of private
+          a structured reading and writing system built over almost 15 years of private
           tutoring. If your student is ready to go deeper, let's talk.
         </p>
         <Link to="/coaching">

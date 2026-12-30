@@ -27,7 +27,7 @@ const Coaching = () => {
               </p>
               <p>
                 This is not standard tutoring. This is a structured system built
-                over 13 years of private tutoring experience, designed for
+                over almost 15 years of private tutoring experience, designed for
                 students who are ready to go deeper and families who are serious
                 about long-term results.
               </p>

@@ -63,7 +63,9 @@ export interface Product {
   /** Leave out for books sold only on Amazon; `price` is then the paperback price. */
   tptUrl?: string;
   amazonUrl?: string;
-  /** Amazon paperback price, shown on the Amazon button, e.g. "$17.99". */
+  /** Set for a Kindle-only book; the button says "Paperback" otherwise. */
+  amazonFormat?: "Kindle";
+  /** Amazon price, shown on the Amazon button, e.g. "$17.99". */
   amazonPrice?: string;
   /** Other Amazon editions, shown under the Amazon button. */
   amazonNote?: string;
@@ -134,6 +136,21 @@ export const PRODUCTS: Product[] = [
     tptUrl: `${TPT}-18975481`,
   },
   {
+    id: "18975413",
+    title: "Florida Algebra 1 EOC Review Complete Bundle: Lessons, Practice Tests & Plan",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$19.99",
+    pages: 167,
+    answerKey: true,
+    squareCover: true,
+    qrImage: "/store/qr-18975413.png",
+    blurb:
+      "Everything in one download: all 27 coaching lessons from Parts 1, 2 and 3, both full practice tests with answer keys, and a 3-month plan.",
+    details: ["Parts 1, 2 & 3 + 2 practice tests", "3-month study plan"],
+    tptUrl: `${TPT}-18975413`,
+  },
+  {
     id: "18975271",
     title: "Florida Algebra 1 EOC Review Part 1: Expressions, Functions and Data",
     category: "florida",
@@ -188,6 +205,18 @@ export const PRODUCTS: Product[] = [
     blurb:
       "Two 45-question practice tests. The answer key names the lesson to review beside every answer.",
     tptUrl: `${TPT}-18975372`,
+  },
+  {
+    id: "florida-eoc-paperback",
+    title: "Florida B.E.S.T. Algebra 1 EOC Review: Coaching and Practice Workbook",
+    category: "florida",
+    grades: "Grades 7–10",
+    price: "$14.99",
+    answerKey: true,
+    blurb:
+      "All the review in one printed book: short coaching lessons with hints, practice on your own, and two full 45-question practice tests with explained answer keys.",
+    details: ["27 lessons", "2 full practice tests"],
+    amazonUrl: "https://www.amazon.com/dp/B0HXZL4HYV",
   },
   // ── Handwriting & coloring ────────────────────────────────────────────
   {
@@ -279,6 +308,20 @@ export const PRODUCTS: Product[] = [
       "Help students hear the other side and answer it fairly. Three guided lessons take them from what someone who disagrees would say to a complete five-part argument.",
     details: ["3 lessons, 5 student pages each", "Answer keys & a rubric for each lesson"],
     amazonUrl: REBUTTAL_AMAZON_URL,
+  },
+
+  {
+    id: "byc-level2-book1",
+    title: "Structure Your Argument: Build Your Case Level 2, Book 1",
+    category: "argument",
+    grades: "Grades 7–9",
+    price: "$19.99",
+    pages: 92,
+    answerKey: true,
+    blurb:
+      "Can you defend a view you disagree with? Eight weeks of debate topics: students choose a side, build a clear claim, support it with reasons and evidence, then test and strengthen it.",
+    details: ["Weeks 1–8", "Parent & Teacher Guide"],
+    amazonUrl: "https://www.amazon.com/dp/B0HY16K74S",
   },
 
   // ── Creative writing ──────────────────────────────────────────────────
@@ -404,6 +447,30 @@ export const PRODUCTS: Product[] = [
     details: ["Life science: cell parts & functions", "Creative writing assignment"],
     tptUrl: `${TPT}Story-Science-The-Cell-City-7th-Grade-Life-Science-Cell-Parts-Functions-16826460`,
   },
+  {
+    id: "18950098",
+    title: "The Broken Clay Tablet: Ancient Mesopotamia Writing Mystery",
+    category: "creative",
+    grades: "Grade 5",
+    price: "$2.50",
+    pages: 7,
+    blurb:
+      "A historical fiction writing mystery set in ancient Mesopotamia, pairing creative writing with world history.",
+    details: ["Historical fiction writing", "World history"],
+    tptUrl: `${TPT}The-Broken-Clay-Tablet-Ancient-Mesopotamia-Writing-Mystery-5th-Grade-18950098`,
+  },
+  {
+    id: "18950152",
+    title: "The Vanishing Cargo: Silk Roads Writing Mystery",
+    category: "creative",
+    grades: "Grade 6",
+    price: "$2.50",
+    pages: 6,
+    blurb:
+      "A historical fiction writing mystery set along the Silk Roads, pairing creative writing with world history.",
+    details: ["Historical fiction writing", "World history"],
+    tptUrl: `${TPT}The-Vanishing-Cargo-Silk-Roads-Writing-Mystery-6th-Grade-18950152`,
+  },
 
   // ── Novel studies & reading ───────────────────────────────────────────
   {
@@ -507,6 +574,20 @@ export const PRODUCTS: Product[] = [
       "High-interest nonfiction passages that pull in even reluctant readers while building real comprehension skills.",
     tptUrl: `${TPT}Tornadoes-Hurricanes-Natural-Disasters-Nonfiction-Comprehension-3-4-5-Grades-16008513`,
   },
+  {
+    id: "18920428",
+    title: "Because of Winn-Dixie Reading Guide: Vocabulary & Sentence Writing",
+    category: "novels",
+    grades: "Grades 3–5",
+    price: "$3.00",
+    pages: 51,
+    answerKey: true,
+    squareCover: true,
+    duration: "10 weeks",
+    blurb:
+      "Ten weeks of homework to go with the novel: vocabulary in story sentences, story questions and a short writing response each week, with sentence starters.",
+    tptUrl: `${TPT}Because-of-Winn-Dixie-Reading-Guide-Vocabulary-and-Sentence-Writing-Homework-18920428`,
+  },
 
   // ── Math & SAT ────────────────────────────────────────────────────────
   {
@@ -556,6 +637,72 @@ export const PRODUCTS: Product[] = [
     blurb:
       "12 no-prep problems in 3 parts, from combining like terms to distributing and combining in the same problem. Full answer key.",
     tptUrl: `${TPT}Simplify-Distribute-Combining-Like-Terms-Distributive-Property-No-Prep-17100862`,
+  },
+
+  {
+    id: "linear-equations",
+    title: "Algebra 1 Made Clear: Solving Linear Equations",
+    category: "math",
+    grades: "Algebra 1",
+    price: "$9.99",
+    pages: 30,
+    answerKey: true,
+    blurb:
+      "Solving equations in plain English, one clear step at a time: from one-step equations to variables on both sides, fractions, decimals and word problems.",
+    details: ["6 short lessons", "84 practice problems"],
+    amazonUrl: "https://www.amazon.com/dp/B0HTFL1XP8",
+  },
+  {
+    id: "exponents",
+    title: "Algebra 1 Made Clear: Exponents",
+    category: "math",
+    grades: "Algebra 1",
+    price: "$9.99",
+    pages: 52,
+    answerKey: true,
+    blurb:
+      "Exponent rules made simple. Each rule is taught in plain English and shown step by step, with plenty of room to practice.",
+    details: ["6 short lessons", "Worked examples and a mixed review"],
+    amazonUrl: "https://www.amazon.com/dp/B0HT9H9T7L",
+  },
+  {
+    id: "texas-staar",
+    title: "Texas STAAR Algebra 1 Omnibus Workbook",
+    category: "math",
+    grades: "Algebra 1",
+    price: "$17.99",
+    answerKey: true,
+    blurb:
+      "A lesson for each STAAR reporting category, practice grouped by question type, a factoring section and two full 50-question practice tests with every answer explained.",
+    details: ["163 practice problems + 84 factoring", "2 full practice tests"],
+    amazonUrl: "https://www.amazon.com/dp/B0HX3M64G1",
+  },
+  {
+    id: "18728069",
+    title: "Math Formula Picture Cards & Visual Tests (Printable PDF)",
+    category: "math",
+    grades: "Grades 8–12",
+    price: "$4.99",
+    pages: 37,
+    answerKey: true,
+    squareCover: true,
+    blurb:
+      "29 printable picture cards that tie each formula to an everyday object, plus five visual tests to check understanding before the ACT or SAT.",
+    details: ["29 picture cards", "5 visual tests"],
+    tptUrl: `${TPT}Math-Formula-Picture-Cards-Visual-Tests-for-ACT-and-SAT-Prep-18728069`,
+  },
+  {
+    id: "math-formula-cards",
+    title: "Math Formula Picture Cards for ACT and SAT Prep (Kindle)",
+    category: "math",
+    grades: "Grades 7–12",
+    price: "$4.99",
+    answerKey: true,
+    blurb:
+      "Each formula is tied to an everyday picture: a pizza for circles, a piggy bank for compound interest, a roller coaster for the vertex of a parabola.",
+    details: ["60 picture cards, 12 quizzes", "SAT-style and ACT-style practice tests"],
+    amazonUrl: "https://www.amazon.com/dp/B0HY1PSZR6",
+    amazonFormat: "Kindle",
   },
 
   // ── Free ──────────────────────────────────────────────────────────────
