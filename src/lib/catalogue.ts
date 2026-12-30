@@ -678,8 +678,22 @@ export const PRODUCTS: Product[] = [
     amazonUrl: "https://www.amazon.com/dp/B0HX3M64G1",
   },
   {
+    id: "18728069",
+    title: "Math Formula Picture Cards & Visual Tests (Printable PDF)",
+    category: "math",
+    grades: "Grades 8–12",
+    price: "$4.99",
+    pages: 37,
+    answerKey: true,
+    squareCover: true,
+    blurb:
+      "29 printable picture cards that tie each formula to an everyday object, plus five visual tests to check understanding before the ACT or SAT.",
+    details: ["29 picture cards", "5 visual tests"],
+    tptUrl: `${TPT}Math-Formula-Picture-Cards-Visual-Tests-for-ACT-and-SAT-Prep-18728069`,
+  },
+  {
     id: "math-formula-cards",
-    title: "Math Formula Picture Cards for ACT and SAT Prep",
+    title: "Math Formula Picture Cards for ACT and SAT Prep (Kindle)",
     category: "math",
     grades: "Grades 7–12",
     price: "$4.99",
