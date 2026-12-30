@@ -218,7 +218,7 @@ export const PRODUCTS: Product[] = [
     details: ["Letters, numbers, then 30 vocabulary units", "Trace it, write it, learn it"],
     tptUrl: CURSIVE_TPT_URL,
     amazonUrl: CURSIVE_AMAZON_URL,
-    amazonPrice: "$17.99",
+    amazonPrice: "$9.95",
   },
   {
     id: "18376942",
@@ -251,7 +251,7 @@ export const PRODUCTS: Product[] = [
     tptUrl: BYC_BOOK1_TPT_URL,
     amazonUrl: BYC_BOOK1_AMAZON_URL,
     amazonPrice: "$19.79",
-    amazonNote: "Also on Kindle ($11.99) and in hardcover ($29.99)",
+    amazonNote: "Also in hardcover ($29.99)",
   },
   {
     id: "18249113",
@@ -268,7 +268,6 @@ export const PRODUCTS: Product[] = [
     tptUrl: FOTA_TPT_URL,
     amazonUrl: FOTA_AMAZON_URL,
     amazonPrice: "$9.99",
-    amazonNote: "Also on Kindle ($5.99)",
   },
 
   // ── Creative writing ──────────────────────────────────────────────────

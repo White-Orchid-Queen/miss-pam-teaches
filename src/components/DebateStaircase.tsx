@@ -267,7 +267,7 @@ export default function DebateStaircase() {
             </li>
             <li>
               <span className="font-bold text-primary">Amazon paperback:</span> 8.5 × 11 in black and white,
-              with the same four students, drawn in black and white, in every lesson. 26 pages, $9.99. Also on Kindle.
+              with the same four students, drawn in black and white, in every lesson. 26 pages, $9.99.
             </li>
           </ul>
         )}
