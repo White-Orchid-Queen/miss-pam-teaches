@@ -72,8 +72,6 @@ export default function LessonOneTry() {
   const [tool, setTool] = useState<"under" | "circle">("under");
   const [marks, setMarks] = useState<Record<string, Mark>>({});
   const [checked, setChecked] = useState(false);
-  const [edition, setEdition] = useState<"color" | "bw">("color");
-  const bw = edition === "bw";
 
   const student = STUDENTS.find((s) => s.id === picked);
   const all = [...CLAIM.map((c, i) => ({ ...c, key: `c${i}` })), ...REASON.map((c, i) => ({ ...c, key: `r${i}` }))];
@@ -114,22 +112,7 @@ export default function LessonOneTry() {
           <p className="text-xs font-bold uppercase tracking-wider text-sky-700">Try it · Lesson 1 · Classroom rules</p>
           <h3 className="text-xl md:text-2xl font-bold text-primary">Should students help create classroom rules?</h3>
         </div>
-        <div className="flex rounded-lg border border-border bg-white p-0.5" role="group" aria-label="Which edition to preview">
-          <button type="button" onClick={() => setEdition("color")} aria-pressed={!bw}
-            className={`text-xs md:text-sm font-bold rounded-md px-3 py-1.5 ${!bw ? "bg-sky-700 text-white" : "text-foreground/70"}`}>
-            Color · TPT PDF
-          </button>
-          <button type="button" onClick={() => setEdition("bw")} aria-pressed={bw}
-            className={`text-xs md:text-sm font-bold rounded-md px-3 py-1.5 ${bw ? "bg-slate-800 text-white" : "text-foreground/70"}`}>
-            Black &amp; white · Amazon
-          </button>
-        </div>
       </div>
-      <p className="text-sm text-muted-foreground -mt-3 mb-5">
-        {bw
-          ? "The Amazon paperback is an 8.5 × 11 black-and-white book, made for writing in by hand."
-          : "The TPT PDF has colorful students and lightly highlighted writing areas, for digital use or color printing."}
-      </p>
 
       <ol className="flex flex-wrap gap-2 mb-6" aria-label="Activity steps">
         {STEPS.map((name, i) => (
@@ -154,7 +137,7 @@ export default function LessonOneTry() {
           <p className="text-foreground/80 mb-4">
             Four students are thinking about the question. <b>Tap the one whose thinking is closest to yours.</b>
           </p>
-          <div className={`grid grid-cols-2 md:grid-cols-4 gap-3 mb-5 transition-[filter] duration-300 ${bw ? "grayscale" : ""}`}>
+          <div className={`grid grid-cols-2 md:grid-cols-4 gap-3 mb-5`}>
             {STUDENTS.map((s) => {
               const on = picked === s.id;
               return (

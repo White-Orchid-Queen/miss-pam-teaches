@@ -12,9 +12,8 @@ export const BYC_BOOK1_TPT_URL =
  */
 export const BYC_BOOK1_AMAZON_URL = "https://www.amazon.com/dp/B0HRNNFSMF";
 
-/** From Opinions to Arguments: the 3-week starter workbook (Amazon paperback). */
+/** From Opinions to Arguments: Book 1 of the series. Sold only on Amazon (KDP Select). */
 export const FOTA_AMAZON_URL = "https://www.amazon.com/dp/B0HRL29KZM";
 
-/** From Opinions to Arguments: printable PDF mini-unit on TPT. */
-export const FOTA_TPT_URL =
-  "https://www.teacherspayteachers.com/Product/Argument-Writing-Mini-Unit-Grades-68-Claim-Reason-Explanation-3-Lessons-18249113";
+/** From Disagreement to Rebuttal: Book 2 of the Debate and Persuasion Series (Amazon paperback). */
+export const REBUTTAL_AMAZON_URL = "https://www.amazon.com/dp/B0HV325TQB";

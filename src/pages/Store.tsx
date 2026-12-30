@@ -44,7 +44,7 @@ const useCatalogueSchema = () => {
           brand: { "@type": "Brand", name: "Miss Pam Teaches" },
           offers: {
             "@type": "Offer",
-            url: p.tptUrl,
+            url: p.tptUrl ?? p.amazonUrl,
             priceCurrency: "USD",
             price: p.price === "Free" ? "0" : p.price.replace("$", ""),
             availability: "https://schema.org/InStock",
@@ -62,15 +62,17 @@ const useCatalogueSchema = () => {
 
 const ProductCard = ({ product }: { product: Product }) => {
   const isFree = product.price === "Free";
+  const store = product.tptUrl ? "TPT" : "Amazon";
+  const mainUrl = product.tptUrl ?? product.amazonUrl;
   return (
     <article className="group flex flex-col bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-shadow overflow-hidden">
       <a
-        href={product.tptUrl}
+        href={mainUrl}
         target="_blank"
         rel="noopener noreferrer"
-        onClick={() => logClick("TPT", product.title)}
+        onClick={() => logClick(store, product.title)}
         className="relative block bg-slate-100 aspect-[612/792] overflow-hidden"
-        aria-label={`${product.title} on Teachers Pay Teachers`}
+        aria-label={`${product.title} on ${store === "TPT" ? "Teachers Pay Teachers" : "Amazon"}`}
       >
         <img
           src={product.coverUrl ?? `/store/${product.id}.webp`}
@@ -163,16 +165,18 @@ const ProductCard = ({ product }: { product: Product }) => {
         )}
 
         <div className="mt-auto pt-3 flex flex-col gap-2">
-          <a
-            href={product.tptUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => logClick("TPT", product.title)}
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary text-primary-foreground font-semibold px-4 py-3 text-sm hover:bg-primary/90 transition-colors"
-          >
-            {isFree ? "Download free on TPT" : "Printable PDF on TPT"}
-            <ExternalLink className="w-4 h-4" aria-hidden="true" />
-          </a>
+          {product.tptUrl && (
+            <a
+              href={product.tptUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => logClick("TPT", product.title)}
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary text-primary-foreground font-semibold px-4 py-3 text-sm hover:bg-primary/90 transition-colors"
+            >
+              {isFree ? "Download free on TPT" : "Printable PDF on TPT"}
+              <ExternalLink className="w-4 h-4" aria-hidden="true" />
+            </a>
+          )}
           {product.amazonUrl && (
             <a
               href={product.amazonUrl}

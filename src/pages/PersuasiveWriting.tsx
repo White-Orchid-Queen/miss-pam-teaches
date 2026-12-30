@@ -2,7 +2,7 @@ import { Navbar, Footer } from "@/components/landing/LandingComponents";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/use-seo";
-import { BYC_BOOK1_AMAZON_URL, BYC_BOOK1_TPT_URL, FOTA_AMAZON_URL, FOTA_TPT_URL } from "@/lib/buildYourCase";
+import { BYC_BOOK1_AMAZON_URL, BYC_BOOK1_TPT_URL, FOTA_AMAZON_URL } from "@/lib/buildYourCase";
 
 const PersuasiveWriting = () => {
   useSEO(
@@ -294,7 +294,7 @@ const PersuasiveWriting = () => {
                 <span>•</span>
                 <span>Grades 6–8</span>
                 <span>•</span>
-                <span>Paperback or PDF</span>
+                <span>Paperback</span>
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
                 From Opinions to Arguments
@@ -335,18 +335,9 @@ const PersuasiveWriting = () => {
                     Paperback on Amazon
                   </Button>
                 </a>
-                <a href={FOTA_TPT_URL} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    className="w-full sm:w-auto h-12 px-8 text-base border-sky-700 text-sky-800 hover:bg-sky-50"
-                  >
-                    Printable PDF on TPT
-                  </Button>
-                </a>
               </div>
               <p className="text-sm text-muted-foreground mt-3">
-                Paperback: 26 pages, $9.99 • Printable PDF: 18 pages, $3.50
+                Paperback: 26 pages, $9.99
               </p>
               <p className="text-sm text-muted-foreground mt-1">
                 Ready for more? Continue with Build Your Case below.

@@ -1,5 +1,5 @@
 import { useState, type KeyboardEvent, type ReactNode } from "react";
-import { FOTA_AMAZON_URL, FOTA_TPT_URL } from "@/lib/buildYourCase";
+import { FOTA_AMAZON_URL, REBUTTAL_AMAZON_URL } from "@/lib/buildYourCase";
 
 // The Debate and Persuasion Series drawn as an isometric staircase:
 // ten books, each step standing on the one before it.
@@ -9,7 +9,8 @@ type Book = {
   n: number;
   title: string;
   stage: Stage;
-  live: boolean;
+  /** Set once the book is on sale. */
+  amazonUrl?: string;
   tag: string;
   desc: string;
   icon: keyof typeof ICONS;
@@ -29,31 +30,31 @@ const COLORS: Record<Stage | "g", { top: string; left: string; right: string }> 
 };
 
 const BOOKS: Book[] = [
-  { n: 1, title: "From Opinions to Arguments", stage: "t", live: true, icon: "bubble",
+  { n: 1, title: "From Opinions to Arguments", stage: "t", amazonUrl: FOTA_AMAZON_URL, icon: "bubble",
     tag: "From “I think” to “here is why.”",
     desc: "A hands-on argument writing workbook. Students turn a plain opinion into a clear claim, support it with a reason, and explain their thinking." },
-  { n: 2, title: "Rebuttal", stage: "t", live: false, icon: "shield",
+  { n: 2, title: "Rebuttal", stage: "t", amazonUrl: REBUTTAL_AMAZON_URL, icon: "shield",
     tag: "Answer the person who disagrees.", desc: "How to answer someone who disagrees with you." },
-  { n: 3, title: "Fallacies", stage: "t", live: false, icon: "fish",
+  { n: 3, title: "Fallacies", stage: "t", icon: "fish",
     tag: "Spot the broken reasoning.",
     desc: "Spotting broken reasoning in your own arguments and in other people's, with fun, visual, silly examples." },
-  { n: 4, title: "Logic", stage: "t", live: false, icon: "gear",
+  { n: 4, title: "Logic", stage: "t", icon: "gear",
     tag: "Build reasoning that holds up.", desc: "Building sound reasoning: if-then thinking, cause and effect." },
-  { n: 5, title: "Understanding the Resolution", stage: "m", live: false, icon: "lens",
+  { n: 5, title: "Understanding the Resolution", stage: "m", icon: "lens",
     tag: "Know exactly what you must prove.",
     desc: "Breaking down the statement you have to argue: key terms, what is being asked, and what each side must prove." },
-  { n: 6, title: "Finding Research", stage: "m", live: false, icon: "books",
+  { n: 6, title: "Finding Research", stage: "m", icon: "books",
     tag: "Go find support for your side.", desc: "Finding sources that support your side, once you know what you are proving." },
-  { n: 7, title: "Judging Evidence", stage: "m", live: false, icon: "scale",
+  { n: 7, title: "Judging Evidence", stage: "m", icon: "scale",
     tag: "Tell good evidence from bad.",
     desc: "Who wrote it, are they an expert, is it recent, does it support the claim, and is there bias?" },
-  { n: 8, title: "Picking Your Strongest Arguments", stage: "m", live: false, icon: "star",
+  { n: 8, title: "Picking Your Strongest Arguments", stage: "m", icon: "star",
     tag: "Keep two or three. Cut the rest.",
     desc: "Sorting through everything you found and choosing the two or three arguments that carry the case." },
-  { n: 9, title: "Researching Rebuttals", stage: "m", live: false, icon: "arrows",
+  { n: 9, title: "Researching Rebuttals", stage: "m", icon: "arrows",
     tag: "Prepare answers before you need them.",
     desc: "Finding what the other side will say and preparing answers in advance." },
-  { n: 10, title: "Fitting It Into the Time", stage: "r", live: false, icon: "watch",
+  { n: 10, title: "Fitting It Into the Time", stage: "r", icon: "watch",
     tag: "Shape it to the clock.",
     desc: "Shaping your strongest arguments and rebuttals into a four-minute speech or a two-minute rebuttal, with timing templates for Team Policy, Lincoln-Douglas, and Parliamentary." },
 ];
@@ -250,33 +251,24 @@ export default function DebateStaircase() {
           <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
             Book {book.n} of 10 · {STAGE_NAME[book.stage]}
           </span>
-          <span className={book.live
+          <span className={book.amazonUrl
             ? "text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full bg-amber-300 text-amber-950"
             : "text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full border border-slate-400 text-slate-600"}>
-            {book.live ? "On TPT & Amazon" : "Being built"}
+            {book.amazonUrl ? "On Amazon" : "Being built"}
           </span>
         </div>
         <h3 className="text-2xl font-bold text-primary mb-2">{book.title}</h3>
         <p className="font-semibold text-sky-900 mb-2">{book.tag}</p>
         <p className="text-foreground/80 leading-relaxed mb-4">{book.desc}</p>
-        {book.live && (
-          <ul className="text-sm text-foreground/80 space-y-2 mb-4">
-            <li>
-              <span className="font-bold text-primary">TPT printable PDF:</span> colorful students and graphics
-              with lightly highlighted writing areas, for digital use or color printing. 18 pages, $3.50.
-            </li>
-            <li>
-              <span className="font-bold text-primary">Amazon paperback:</span> 8.5 × 11 in black and white,
-              with the same four students, drawn in black and white, in every lesson. 26 pages, $9.99.
-            </li>
-          </ul>
+        {book.amazonUrl && (
+          <p className="text-sm text-foreground/80 mb-4">
+            <span className="font-bold text-primary">Amazon paperback:</span> 8.5 × 11 in black and white. 26 pages, $9.99.
+          </p>
         )}
-        {book.live ? (
+        {book.amazonUrl ? (
           <div className="flex flex-wrap gap-3 mb-4">
-            <a href={FOTA_TPT_URL} target="_blank" rel="noopener noreferrer"
-              className="text-sm font-bold text-white bg-sky-700 hover:bg-sky-800 rounded-lg px-4 py-2">TPT</a>
-            <a href={FOTA_AMAZON_URL} target="_blank" rel="noopener noreferrer"
-              className="text-sm font-bold text-sky-800 border border-sky-700 hover:bg-sky-50 rounded-lg px-4 py-2">Amazon</a>
+            <a href={book.amazonUrl} target="_blank" rel="noopener noreferrer"
+              className="text-sm font-bold text-white bg-sky-700 hover:bg-sky-800 rounded-lg px-4 py-2">Get it on Amazon</a>
           </div>
         ) : (
           <p className="text-sm text-muted-foreground mb-4">This book is being built. Start with Book 1 today.</p>
