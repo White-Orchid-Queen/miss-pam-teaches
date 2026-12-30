@@ -609,9 +609,10 @@ export const PRODUCTS: Product[] = [
     title: "Adding vs. Multiplying Terms: Combining Like Terms & Exponent Rules",
     category: "math",
     grades: "Grades 6–10",
-    price: "$4.00",
+    price: "$3.00",
     pages: 36,
     answerKey: true,
+    squareCover: true,
     blurb:
       "A 34-page bundle on the skill that trips students up most: knowing when to add and when to multiply. Like terms, product of powers and power of a power.",
     details: ["Pre-Algebra & Algebra 1"],
@@ -623,6 +624,7 @@ export const PRODUCTS: Product[] = [
     category: "math",
     grades: "Grades 7–12",
     price: "$1.50",
+    squareCover: true,
     blurb:
       "Scaffolded, step-by-step practice for finding interior angle sums, one interior angle and one exterior angle in regular polygons.",
     tptUrl: `${TPT}Regular-Polygon-Interior-and-Exterior-Angles-Worksheets-3-Step-Practice-17557802`,
@@ -634,6 +636,7 @@ export const PRODUCTS: Product[] = [
     grades: "Grades 6–10",
     price: "$1.00",
     answerKey: true,
+    squareCover: true,
     blurb:
       "12 no-prep problems in 3 parts, from combining like terms to distributing and combining in the same problem. Full answer key.",
     tptUrl: `${TPT}Simplify-Distribute-Combining-Like-Terms-Distributive-Property-No-Prep-17100862`,
