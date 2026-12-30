@@ -4,7 +4,7 @@
 // image in public/store/ (named <id>.webp). To add an Amazon paperback to a
 // product, fill in `amazonUrl` and the "Paperback on Amazon" button appears.
 
-import { BYC_BOOK1_AMAZON_URL, BYC_BOOK1_TPT_URL, FOTA_AMAZON_URL, FOTA_TPT_URL } from "@/lib/buildYourCase";
+import { BYC_BOOK1_AMAZON_URL, BYC_BOOK1_TPT_URL, FOTA_AMAZON_URL, REBUTTAL_AMAZON_URL } from "@/lib/buildYourCase";
 import {
   ADVENT_AMAZON_URL,
   ADVENT_TPT_URL,
@@ -41,7 +41,7 @@ export interface Category {
 }
 
 export interface Product {
-  /** TPT product number; also the cover image name in public/store/. */
+  /** TPT product number (or a short name); also the cover image name in public/store/. */
   id: string;
   /** Square TPT thumbnail to show instead of the local cover image. */
   coverUrl?: string;
@@ -60,7 +60,8 @@ export interface Product {
   compareAt?: string;
   blurb: string;
   details?: string[];
-  tptUrl: string;
+  /** Leave out for books sold only on Amazon; `price` is then the paperback price. */
+  tptUrl?: string;
   amazonUrl?: string;
   /** Amazon paperback price, shown on the Amazon button, e.g. "$17.99". */
   amazonPrice?: string;
@@ -218,7 +219,7 @@ export const PRODUCTS: Product[] = [
     details: ["Letters, numbers, then 30 vocabulary units", "Trace it, write it, learn it"],
     tptUrl: CURSIVE_TPT_URL,
     amazonUrl: CURSIVE_AMAZON_URL,
-    amazonPrice: "$17.99",
+    amazonPrice: "$9.95",
   },
   {
     id: "18376942",
@@ -251,24 +252,33 @@ export const PRODUCTS: Product[] = [
     tptUrl: BYC_BOOK1_TPT_URL,
     amazonUrl: BYC_BOOK1_AMAZON_URL,
     amazonPrice: "$19.79",
-    amazonNote: "Also on Kindle ($11.99) and in hardcover ($29.99)",
+    amazonNote: "Also in hardcover ($29.99)",
   },
   {
     id: "18249113",
-    title: "From Opinions to Arguments: Argument Writing Mini Unit",
+    title: "From Opinions to Arguments: A Hands-On Argument Writing Workbook",
     category: "argument",
     grades: "Grades 6–8",
-    price: "$3.50",
-    pages: 18,
+    price: "$9.99",
+    pages: 26,
     answerKey: true,
-    duration: "3 hours",
     blurb:
       "Three hands-on lessons that turn an opinion into a clear claim, supported by a reason and explained in the student's own words. The perfect starting point before Build Your Case.",
-    details: ["3 lessons, 30–45 minutes each", "Claim, reason & explanation"],
-    tptUrl: FOTA_TPT_URL,
+    details: ["3 lessons, 5 student pages each", "Claim, reason & explanation"],
     amazonUrl: FOTA_AMAZON_URL,
-    amazonPrice: "$9.99",
-    amazonNote: "Also on Kindle ($5.99)",
+  },
+  {
+    id: "rebuttal",
+    title: "From Disagreement to Rebuttal: A Hands-On Rebuttal Writing Workbook",
+    category: "argument",
+    grades: "Grades 6–8",
+    price: "$9.99",
+    pages: 26,
+    answerKey: true,
+    blurb:
+      "Help students hear the other side and answer it fairly. Three guided lessons take them from what someone who disagrees would say to a complete five-part argument.",
+    details: ["3 lessons, 5 student pages each", "Answer keys & a rubric for each lesson"],
+    amazonUrl: REBUTTAL_AMAZON_URL,
   },
 
   // ── Creative writing ──────────────────────────────────────────────────

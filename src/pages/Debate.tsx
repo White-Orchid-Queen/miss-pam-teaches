@@ -9,7 +9,6 @@ import {
   BYC_BOOK1_AMAZON_URL,
   BYC_BOOK1_TPT_URL,
   FOTA_AMAZON_URL,
-  FOTA_TPT_URL,
 } from "@/lib/buildYourCase";
 import {
   BarChart3,
@@ -209,7 +208,7 @@ const BookOneButtons = ({ stacked = false }: { stacked?: boolean }) => {
 const Debate = () => {
   useSEO(
     "Build Your Case: Argument Writing & Debate Prep for Grades 5–9 | Miss Pam Teaches",
-    "Build Your Case is an argument writing and debate prep series. Argument Builder (grades 5–7) teaches claim, reason, support, explanation, counterclaim, and response with support that fades each week. Start with the 3-lesson Claim, Reason & Explanation mini unit (grades 6–8), available as a printable PDF on TPT and as a paperback on Amazon.",
+    "Build Your Case is an argument writing and debate prep series. Argument Builder (grades 5–7) teaches claim, reason, support, explanation, counterclaim, and response with support that fades each week. Start with the 3-lesson Claim, Reason & Explanation mini unit (grades 6–8), available as a paperback on Amazon.",
   );
 
   return (
@@ -263,7 +262,7 @@ const Debate = () => {
                   <span aria-hidden="true">•</span>
                   <span>Grades 6–8</span>
                   <span aria-hidden="true">•</span>
-                  <span>Paperback or PDF</span>
+                  <span>Paperback</span>
                 </div>
                 <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
                   Argument Writing Mini Unit: Claim, Reason &amp; Explanation
@@ -314,19 +313,6 @@ const Debate = () => {
               <div className="text-center">
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                   <a
-                    href={FOTA_TPT_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full sm:w-auto"
-                  >
-                    <Button
-                      size="lg"
-                      className="w-full sm:w-auto h-12 px-8 text-base shadow-sm bg-sky-700 hover:bg-sky-800 text-white"
-                    >
-                      Printable PDF on TPT
-                    </Button>
-                  </a>
-                  <a
                     href={FOTA_AMAZON_URL}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -342,9 +328,7 @@ const Debate = () => {
                   </a>
                 </div>
                 <p className="text-sm text-muted-foreground mt-3">
-                  Printable PDF: 18 color pages for digital use or color
-                  printing, $3.50, rubric included • Paperback: 26
-                  black-and-white pages, 8.5 × 11, $9.99
+                  Paperback: 26 black-and-white pages, 8.5 × 11, $9.99
                 </p>
                 <p className="text-sm text-muted-foreground mt-1">
                   Ready for more? Continue with Argument Builder below.
@@ -366,8 +350,8 @@ const Debate = () => {
                   <p className="text-foreground/80 leading-relaxed">
                     From Opinions to Arguments is Book 1 of 10. Each book teaches
                     one skill and builds on the one before it, from a plain
-                    opinion all the way to a timed debate speech. Book 1 is on
-                    TPT and Amazon now. Books 2–10 are being built.
+                    opinion all the way to a timed debate speech. Books 1 and 2 are
+                    on Amazon now. Books 3–10 are being built.
                   </p>
                 </div>
                 <DebateStaircase />
