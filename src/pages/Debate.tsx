@@ -483,6 +483,9 @@ const Debate = () => {
                 Omnibus: Weeks 1–24 in one book
               </a>
             </div>
+            <p className="mt-4 text-center text-foreground/80">
+              The omnibus is $44.99, compared with $59.97 for the three workbooks bought separately in paperback. You save $14.98.
+            </p>
           </section>
 
           {/* Weeks 1–8 */}
