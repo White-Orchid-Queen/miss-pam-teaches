@@ -371,7 +371,12 @@ const Debate = () => {
             </h2>
             <div className="grid md:grid-cols-2 gap-6 md:gap-8">
               <div className="bg-slate-50 rounded-3xl p-6 md:p-8 border border-border/50 shadow-sm flex flex-col">
-                <SeriesLogo grades="5th–7th Grade" title="Argument Builder" subtitle="Level 1 • Argument Foundations" className="mb-6" />
+                <SeriesLogo level={1} grades="Grades 5–7" title="Argument Builder" subtitle="Argument Foundations" className="mb-5" />
+                <div className="mb-5 flex justify-center gap-3">
+                  <img src="/store/17404401.webp" alt="Level 1, Book 1 cover" loading="lazy" className="w-1/3 max-w-[110px] rounded-md border border-slate-200 shadow-sm" />
+                  <img src="/store/byc-level1-book2.webp" alt="Level 1, Book 2 cover" loading="lazy" className="w-1/3 max-w-[110px] rounded-md border border-slate-200 shadow-sm" />
+                  <img src="/store/byc-level1-book3.webp" alt="Level 1, Book 3 cover" loading="lazy" className="w-1/3 max-w-[110px] rounded-md border border-slate-200 shadow-sm" />
+                </div>
                 <p className="text-sm font-bold uppercase tracking-wider text-center text-muted-foreground mb-3">
                   All 3 books (Weeks 1–24) available now
                 </p>
@@ -404,7 +409,10 @@ const Debate = () => {
                 </div>
               </div>
               <div className="bg-slate-50 rounded-3xl p-6 md:p-8 border border-border/50 shadow-sm flex flex-col">
-                <SeriesLogo grades="7th–9th Grade" title="Argument Challenger" subtitle="Level 2 • Analytical Foundations" className="mb-6" />
+                <SeriesLogo level={2} grades="Grades 7–9" title="Argument Challenger" subtitle="Argument and Defense" className="mb-5" />
+                <div className="mb-5 flex justify-center gap-3">
+                  <img src="/store/byc-level2-book1.webp" alt="Level 2, Book 1 cover" loading="lazy" className="w-1/3 max-w-[110px] rounded-md border border-slate-200 shadow-sm" />
+                </div>
                 <p className="text-sm font-bold uppercase tracking-wider text-center text-muted-foreground mb-3">
                   Book 1 (Weeks 1–8) on Amazon now
                 </p>

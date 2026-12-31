@@ -1,77 +1,36 @@
 import { cn } from "@/lib/utils";
 
-const TEAL = "#14B8A6";
-const NAVY = "hsl(var(--primary))";
-const GOLD = "#F5B700";
+// Colors and marks match the printed Build Your Case covers.
+const TEAL = "#15868A";
+const NAVY = "#132647";
+const GOLD = "#DCA834";
+const SERIF = "Georgia, 'Times New Roman', serif";
 
-/** Two overlapping speech bubbles with a little "spark". Scales to any size. */
+const LEVELS = {
+  1: { block: TEAL, label: GOLD },
+  2: { block: "#BF5B1D", label: "#FFF6E6" },
+};
+
+/** Two outline speech bubbles with a gold star between them. Scales to any size. */
 export const BubblesMark = ({ className }: { className?: string }) => (
-  <svg
-    viewBox="0 0 120 96"
-    className={cn("h-auto", className)}
-    aria-hidden="true"
-    focusable="false"
-  >
-    {/* spark */}
-    <g stroke={GOLD} strokeWidth="5" strokeLinecap="round">
-      <line x1="52" y1="6" x2="57" y2="17" />
-      <line x1="38" y1="14" x2="47" y2="22" />
-      <line x1="32" y1="30" x2="43" y2="31" />
+  <svg viewBox="0 0 150 60" className={cn("h-auto", className)} aria-hidden="true" focusable="false">
+    <g fill="none" strokeWidth="5" strokeLinejoin="round">
+      <path d="M8 4h42q5 0 5 5v28q0 5-5 5h-7v13L31 42H8q-5 0-5-5V9q0-5 5-5z" stroke={NAVY} />
+      <path d="M100 4h42q5 0 5 5v28q0 5-5 5h-7v13l-12-13h-23q-5 0-5-5V9q0-5 5-5z" stroke={TEAL} />
     </g>
-    {/* navy bubble (back) */}
-    <path
-      d="M40 38c17 0 30 10.5 30 24s-13 24-30 24c-3.4 0-6.6-.4-9.6-1.2L22 92l1.6-11C15.200 76.6 10 69.700 10 62c0-13.5 13-24 30-24z"
-      fill={NAVY}
-    />
-    <g fill="#fff">
-      <circle cx="29" cy="62" r="3.6" />
-      <circle cx="40" cy="62" r="3.6" />
-      <circle cx="51" cy="62" r="3.6" />
-    </g>
-    {/* teal bubble (front) with a white gap where it overlaps */}
-    <path
-      d="M82 12c19.300 0 34 12.100 34 27 0 9-5.300 17-13.600 22L104 74l-12.500-8.200C88.500 66.500 85.300 67 82 67c-19.300 0-34-12.300-34-27.500S62.700 12 82 12z"
-      fill={TEAL}
-      stroke="#fff"
-      strokeWidth="4"
-      strokeLinejoin="round"
-    />
-    <g fill="#fff">
-      <circle cx="70" cy="39.500" r="4" />
-      <circle cx="82" cy="39.500" r="4" />
-      <circle cx="94" cy="39.500" r="4" />
-    </g>
-  </svg>
-);
-
-/** Gold swoosh that sits under the wordmark. Stretches to its container. */
-const Swoosh = ({ className }: { className?: string }) => (
-  <svg
-    viewBox="0 0 300 14"
-    preserveAspectRatio="none"
-    className={cn("w-full h-2 md:h-3", className)}
-    aria-hidden="true"
-    focusable="false"
-  >
-    <path
-      d="M4 11C80 1 220 1 296 9"
-      fill="none"
-      stroke={GOLD}
-      strokeWidth="5"
-      strokeLinecap="round"
-    />
+    <path d="M75 10q2.500 11 13 13-10.500 2-13 13-2.500-11-13-13 10.500-2 13-13z" fill={GOLD} />
   </svg>
 );
 
 /** The main "Build Your Case" logo: bubbles, wordmark, swoosh and tagline, stacked. */
 export const BuildACaseLogo = ({ className }: { className?: string }) => (
   <div className={cn("inline-flex flex-col items-center text-center", className)}>
-    <BubblesMark className="w-20 sm:w-24 md:w-28 mb-1" />
-    <h1 className="font-extrabold tracking-tight text-primary leading-none text-4xl sm:text-6xl md:text-7xl">
+    <BubblesMark className="w-28 sm:w-36 mb-3" />
+    <h1 className="font-bold leading-none text-4xl sm:text-6xl md:text-7xl" style={{ color: NAVY, fontFamily: SERIF }}>
       Build Your Case
       <span className="sr-only"> — Debate and Argument Writing for Grades 5–9</span>
     </h1>
-    <Swoosh className="mt-3 max-w-[90%]" />
+    <span className="mt-4 h-1.5 w-full max-w-[90%]" style={{ background: GOLD }} aria-hidden="true" />
     <span className="mt-3 font-bold text-primary text-base sm:text-lg md:text-xl leading-snug">
       Build it. Prove it. Defend it.
       <br />
@@ -80,36 +39,37 @@ export const BuildACaseLogo = ({ className }: { className?: string }) => (
   </div>
 );
 
-/** Smaller side-by-side version for each series card. */
+/** Series card header, laid out like the middle band of the book covers. */
 export const SeriesLogo = ({
+  level,
   grades,
   title,
   subtitle,
   className,
 }: {
+  level: 1 | 2;
   grades: string;
   title: string;
-  subtitle?: string;
+  subtitle: string;
   className?: string;
 }) => (
-  <div className={cn("flex flex-col items-center text-center", className)}>
-    <span
-      className="text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-4 py-1 rounded-full mb-4"
-      style={{ background: "#0F9488" }}
-    >
-      {grades}
-    </span>
-    <div className="flex items-center gap-3">
-      <BubblesMark className="w-14 sm:w-16 shrink-0" />
-      <span className="text-left">
-        <span className="block font-extrabold tracking-tight text-primary leading-[1.05] text-2xl sm:text-3xl">
-          {title}
-        </span>
-        {subtitle && (
-          <span className="block mt-1 text-sm sm:text-base font-semibold text-teal-700">{subtitle}</span>
-        )}
+  <div
+    className={cn("flex overflow-hidden rounded-xl text-white text-center", className)}
+    style={{ background: NAVY, borderTop: `5px solid ${GOLD}`, borderBottom: `5px solid ${GOLD}` }}
+  >
+    <div className="flex w-24 sm:w-28 shrink-0 flex-col">
+      <div className="flex flex-1 flex-col items-center justify-center py-3" style={{ background: LEVELS[level].block }}>
+        <span className="text-sm font-bold uppercase">Level</span>
+        <span className="text-7xl font-bold leading-none" style={{ fontFamily: SERIF }}>{level}</span>
+      </div>
+      <span className="py-2 text-xs font-bold uppercase" style={{ background: LEVELS[level].label, color: NAVY }}>
+        {grades}
       </span>
     </div>
-    <Swoosh className="mt-3 max-w-[85%]" />
+    <div className="flex flex-1 flex-col items-center justify-center px-3 py-4">
+      <span className="text-sm font-bold" style={{ color: GOLD }}>{subtitle}</span>
+      <h3 className="mt-2 text-2xl font-bold leading-tight" style={{ fontFamily: SERIF }}>{title}</h3>
+      <span className="mt-2 text-xs font-bold">Persuasive Writing &amp; Debate</span>
+    </div>
   </div>
 );

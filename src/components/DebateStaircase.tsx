@@ -33,7 +33,7 @@ const BOOKS: Book[] = [
   { n: 1, title: "From Opinions to Arguments", stage: "t", amazonUrl: FOTA_AMAZON_URL, icon: "bubble",
     tag: "From “I think” to “here is why.”",
     desc: "A hands-on argument writing workbook. Students turn a plain opinion into a clear claim, support it with a reason, and explain their thinking." },
-  { n: 2, title: "Rebuttal", stage: "t", amazonUrl: REBUTTAL_AMAZON_URL, icon: "shield",
+  { n: 2, title: "From Disagreement to Rebuttal", stage: "t", amazonUrl: REBUTTAL_AMAZON_URL, icon: "shield",
     tag: "Answer the person who disagrees.", desc: "How to answer someone who disagrees with you." },
   { n: 3, title: "Fallacies", stage: "t", icon: "fish",
     tag: "Spot the broken reasoning.",
@@ -231,6 +231,19 @@ export default function DebateStaircase() {
   return (
     <div className="grid md:grid-cols-[1.4fr_1fr] gap-8 items-center">
       <div className="min-w-0">
+        {/* The books on sale, in one column, numbered to match their steps. */}
+        <ul className="mx-auto mb-4 flex w-full max-w-sm flex-col gap-2">
+          {BOOKS.filter((b) => b.amazonUrl).map((b) => (
+            <li key={b.n}>
+              <button type="button" onClick={() => setSel(b.n)} aria-pressed={sel === b.n}
+                className="flex w-full items-center gap-3 rounded-xl border border-border bg-white px-3 py-2 text-left hover:border-primary aria-pressed:border-primary">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-lg font-extrabold text-white"
+                  style={{ background: COLORS[b.stage].left }}>{b.n}</span>
+                <span className="font-bold leading-snug text-primary">{b.title}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
         <svg viewBox="-300 -395 600 735" className="w-full h-auto overflow-visible"
           role="group" aria-label="The Debate and Persuasion Series as a staircase of ten books">
           <Box x0={-0.35} y0={-0.35} x1={4.35} y1={4.35} z0={-0.4} z1={0} c={COLORS.g} />
