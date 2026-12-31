@@ -451,6 +451,40 @@ const Debate = () => {
             </ol>
           </section>
 
+          {/* 24-week path */}
+          <section className="mb-20 md:mb-24 max-w-3xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-bold text-primary text-center">
+              A 24-Week Path in Three Books
+            </h2>
+            <p className="mt-4 text-lg text-foreground/80 text-center">
+              The series is organized into three 8-week books. Each book reduces the support and asks for
+              more developed, better-supported answers, so skills build steadily without overwhelming
+              students.
+            </p>
+            <ol className="mt-8 space-y-4">
+              <li className="bg-slate-50 rounded-2xl p-5 border border-border/50">
+                <h3 className="text-lg font-bold text-primary">Book 1, Weeks 1–8 (Argument Foundations)</h3>
+                <p className="mt-1 text-foreground/80">Students learn the six parts with models, reason lists, and sentence frames. The support fades week by week. By Week 6, students plan and write a full argument on their own, and Weeks 7–8 focus on representing the other side fairly and answering it.</p>
+              </li>
+              <li className="bg-slate-50 rounded-2xl p-5 border border-border/50">
+                <h3 className="text-lg font-bold text-primary">Book 2, Weeks 9–16</h3>
+                <p className="mt-1 text-foreground/80">Students use the same process on their own while each week adds a harder skill, such as choosing stronger support, telling facts from examples, explaining causes and effects, and writing stronger responses to the other side.</p>
+              </li>
+              <li className="bg-slate-50 rounded-2xl p-5 border border-border/50">
+                <h3 className="text-lg font-bold text-primary">Book 3, Weeks 17–24</h3>
+                <p className="mt-1 text-foreground/80">Students write independently first, then test their arguments against new situations, qualify their claims, propose fair exceptions, and prepare to defend their case out loud.</p>
+              </li>
+            </ol>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center text-center">
+              <a href={BYC_SERIES_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
+                See Books 1, 2 and 3 together on Amazon
+              </a>
+              <a href={BYC_OMNIBUS_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="rounded-xl border-2 border-primary px-5 py-3 font-semibold text-primary hover:bg-slate-50">
+                Omnibus: Weeks 1–24 in one book
+              </a>
+            </div>
+          </section>
+
           {/* Weeks 1–8 */}
           <section id="foundations" className="mb-20 md:mb-24 scroll-mt-28">
             <div className="text-center max-w-3xl mx-auto mb-12">
@@ -599,15 +633,6 @@ const Debate = () => {
               <a href={BYC_BOOK3_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
                 Get Book 3 on Amazon
               </a>
-              <p className="mt-4">
-                <a href={BYC_OMNIBUS_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline">
-                  Or get all three books in one volume
-                </a>
-                <span className="mx-2 text-slate-400" aria-hidden="true">|</span>
-                <a href={BYC_SERIES_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline">
-                  See the Level 1 series on Amazon
-                </a>
-              </p>
             </div>
           </section>
 
