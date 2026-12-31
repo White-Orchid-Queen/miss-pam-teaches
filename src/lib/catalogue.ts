@@ -4,7 +4,7 @@
 // image in public/store/ (named <id>.webp). To add an Amazon paperback to a
 // product, fill in `amazonUrl` and the "Paperback on Amazon" button appears.
 
-import { BYC_BOOK1_AMAZON_URL, BYC_BOOK1_TPT_URL, FOTA_AMAZON_URL, REBUTTAL_AMAZON_URL } from "@/lib/buildYourCase";
+import { BYC_BOOK1_AMAZON_URL, BYC_BOOK1_TPT_URL, BYC_BOOK2_AMAZON_URL, BYC_BOOK3_AMAZON_URL, BYC_OMNIBUS_AMAZON_URL, FOTA_AMAZON_URL, REBUTTAL_AMAZON_URL } from "@/lib/buildYourCase";
 import {
   ADVENT_AMAZON_URL,
   ADVENT_TPT_URL,
@@ -287,9 +287,47 @@ export const PRODUCTS: Product[] = [
     details: ["8 weeks", "Claim, evidence, counterclaim & response", "Parent & Teacher Guide"],
     tptUrl: BYC_BOOK1_TPT_URL,
     amazonUrl: BYC_BOOK1_AMAZON_URL,
-    amazonPrice: "$19.79",
+    amazonPrice: "$19.99",
     amazonNote: "Also in hardcover ($29.99)",
   },
+  {
+    id: "byc-level1-book2",
+    title: "Strengthen the Case: Build Your Case Level 1, Book 2",
+    category: "argument",
+    grades: "Grades 5–7",
+    price: "$19.99",
+    blurb:
+      "Eight weekly lessons on questions students care about. Students move from one persuasive paragraph to complete four- and five-paragraph essays.",
+    details: ["Weeks 9–16", "Parent & Teacher Guide"],
+    amazonUrl: BYC_BOOK2_AMAZON_URL,
+  },
+
+  {
+    id: "byc-level1-book3",
+    title: "Defend the Case: Build Your Case Level 1, Book 3",
+    category: "argument",
+    grades: "Grades 5–7",
+    price: "$19.99",
+    pages: 134,
+    blurb:
+      "Eight weekly lessons that finish Level 1. Students draft first, test their case against new details, answer the strongest objection and revise. Each week ends with a spoken defense.",
+    details: ["Weeks 17–24", "Parent & Teacher Guide", "No research required"],
+    amazonUrl: BYC_BOOK3_AMAZON_URL,
+  },
+
+  {
+    id: "byc-level1-omnibus",
+    title: "Build Your Case: Complete Level 1, Books 1–3",
+    category: "argument",
+    grades: "Grades 5–7",
+    price: "$44.99",
+    pages: 313,
+    blurb:
+      "Three books in one volume: a full 24 weeks of argument writing, from learning the six parts of a strong argument to defending a case out loud. Save $14.98 compared with buying the three paperbacks separately.",
+    details: ["Weeks 1–24", "Books 1, 2 and 3 in one volume"],
+    amazonUrl: BYC_OMNIBUS_AMAZON_URL,
+  },
+
   {
     id: "18249113",
     title: "From Opinions to Arguments: A Hands-On Argument Writing Workbook",

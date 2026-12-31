@@ -8,6 +8,10 @@ import LessonOneTry from "@/components/LessonOneTry";
 import {
   BYC_BOOK1_AMAZON_URL,
   BYC_BOOK1_TPT_URL,
+  BYC_BOOK2_AMAZON_URL,
+  BYC_BOOK3_AMAZON_URL,
+  BYC_OMNIBUS_AMAZON_URL,
+  BYC_SERIES_AMAZON_URL,
   FOTA_AMAZON_URL,
 } from "@/lib/buildYourCase";
 import {
@@ -447,6 +451,43 @@ const Debate = () => {
             </ol>
           </section>
 
+          {/* 24-week path */}
+          <section className="mb-20 md:mb-24 max-w-3xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-bold text-primary text-center">
+              A 24-Week Path in Three Books
+            </h2>
+            <p className="mt-4 text-lg text-foreground/80 text-center">
+              The series is organized into three 8-week books. Each book reduces the support and asks for
+              more developed, better-supported answers, so skills build steadily without overwhelming
+              students.
+            </p>
+            <ol className="mt-8 space-y-4">
+              <li className="bg-slate-50 rounded-2xl p-5 border border-border/50">
+                <h3 className="text-lg font-bold text-primary">Book 1, Weeks 1–8 (Argument Foundations)</h3>
+                <p className="mt-1 text-foreground/80">Students learn the six parts with models, reason lists, and sentence frames. The support fades week by week. By Week 6, students plan and write a full argument on their own, and Weeks 7–8 focus on representing the other side fairly and answering it.</p>
+              </li>
+              <li className="bg-slate-50 rounded-2xl p-5 border border-border/50">
+                <h3 className="text-lg font-bold text-primary">Book 2, Weeks 9–16</h3>
+                <p className="mt-1 text-foreground/80">Students use the same process on their own while each week adds a harder skill, such as choosing stronger support, telling facts from examples, explaining causes and effects, and writing stronger responses to the other side.</p>
+              </li>
+              <li className="bg-slate-50 rounded-2xl p-5 border border-border/50">
+                <h3 className="text-lg font-bold text-primary">Book 3, Weeks 17–24</h3>
+                <p className="mt-1 text-foreground/80">Students write independently first, then test their arguments against new situations, qualify their claims, propose fair exceptions, and prepare to defend their case out loud.</p>
+              </li>
+            </ol>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center text-center">
+              <a href={BYC_SERIES_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
+                See Books 1, 2 and 3 together on Amazon
+              </a>
+              <a href={BYC_OMNIBUS_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="rounded-xl border-2 border-primary px-5 py-3 font-semibold text-primary hover:bg-slate-50">
+                Omnibus: Weeks 1–24 in one book
+              </a>
+            </div>
+            <p className="mt-4 text-center text-foreground/80">
+              The omnibus is $44.99, compared with $59.97 for the three workbooks bought separately in paperback. You save $14.98.
+            </p>
+          </section>
+
           {/* Weeks 1–8 */}
           <section id="foundations" className="mb-20 md:mb-24 scroll-mt-28">
             <div className="text-center max-w-3xl mx-auto mb-12">
@@ -544,7 +585,7 @@ const Debate = () => {
           <section id="strengthen" className="mb-20 md:mb-24 scroll-mt-28">
             <div className="text-center max-w-3xl mx-auto mb-12">
               <span className="bg-primary/10 text-primary text-sm font-bold px-4 py-1.5 rounded-full">
-                Argument Builder • Book 2 • Weeks 9–16 • Coming Soon
+                Argument Builder • Book 2 • Weeks 9–16 • Available Now
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-primary mt-6 mb-4">
                 Strengthen the Case
@@ -553,6 +594,9 @@ const Debate = () => {
                 Students keep the same six-part process and use it on their
                 own, while each week adds a harder reasoning or evidence skill.
               </p>
+              <a href={BYC_BOOK2_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
+                Get Book 2 on Amazon
+              </a>
             </div>
             <ol className="relative max-w-3xl mx-auto space-y-4 before:absolute before:left-6 before:top-6 before:bottom-6 before:w-0.5 before:bg-primary/10">
               {ladder.map(({ weeks, name, text, Icon }) => (
@@ -579,7 +623,7 @@ const Debate = () => {
           <section id="defend" className="mb-20 md:mb-24 scroll-mt-28">
             <div className="text-center max-w-3xl mx-auto">
               <span className="bg-primary/10 text-primary text-sm font-bold px-4 py-1.5 rounded-full">
-                Argument Builder • Book 3 • Weeks 17–24 • Coming Later
+                Argument Builder • Book 3 • Weeks 17–24 • Available Now
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-primary mt-6 mb-4">
                 Defend the Case
@@ -589,6 +633,9 @@ const Debate = () => {
                 they test their argument against new situations, qualify their
                 claim, propose a fair exception, and defend their case out loud.
               </p>
+              <a href={BYC_BOOK3_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
+                Get Book 3 on Amazon
+              </a>
             </div>
           </section>
 
