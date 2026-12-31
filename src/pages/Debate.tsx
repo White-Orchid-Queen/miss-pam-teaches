@@ -353,10 +353,10 @@ const Debate = () => {
                     Debate and Persuasion Series: 3 Mini Lessons Per Book
                   </h3>
                   <p className="text-foreground/80 leading-relaxed">
-                    From Opinions to Arguments is Book 1 of 10. Each book teaches
-                    one skill and builds on the one before it, from a plain
-                    opinion all the way to a timed debate speech. Books 1 and 2 are
-                    on Amazon now. Books 3–10 are being built.
+                    This is a 10-book series. The first two are live on Amazon.
+                    Each book teaches one skill and builds on the one before it,
+                    from a plain opinion all the way to a timed debate speech.
+                    Books 3–10 are being built.
                   </p>
                 </div>
                 <DebateStaircase />
