@@ -70,7 +70,7 @@ const Parents = () => {
               <li>World history: reading and writing</li>
             </ul>
             <p className={text}>
-              Each week also includes a grammar worksheet to support writing improvement.
+              Each week also includes grammar worksheet(s) to support writing improvement.
             </p>
           </section>
 
