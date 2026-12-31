@@ -12,6 +12,7 @@ import {
   BYC_BOOK3_AMAZON_URL,
   BYC_OMNIBUS_AMAZON_URL,
   BYC_SERIES_AMAZON_URL,
+  BYC_L2_BOOK1_AMAZON_URL,
   FOTA_AMAZON_URL,
 } from "@/lib/buildYourCase";
 import {
@@ -372,38 +373,52 @@ const Debate = () => {
               <div className="bg-slate-50 rounded-3xl p-6 md:p-8 border border-border/50 shadow-sm flex flex-col">
                 <SeriesLogo grades="5th–7th Grade" title="Argument Builder" subtitle="Level 1 • Argument Foundations" className="mb-6" />
                 <p className="text-sm font-bold uppercase tracking-wider text-center text-muted-foreground mb-3">
-                  Book 1 (Weeks 1–8) available now
+                  All 3 books (Weeks 1–24) available now
                 </p>
                 <p className="text-foreground/80 mb-6 flex-grow">
-                  A 24-week path in three 8-week books. Book 1 teaches the six
-                  parts of an argument with support that fades each week, plus
-                  a Parent &amp; Teacher Guide. Books 2 and 3 make every part
-                  stronger and move students to defending their case on their
-                  own.
+                  A 24-week path in three 8-week books, each with a Parent &amp;
+                  Teacher Guide. Book 1 teaches the six parts of an argument.
+                  Books 2 and 3 make every part stronger and move students to
+                  defending their case on their own. Also in one omnibus volume.
                 </p>
                 <div className="flex flex-col gap-3">
-                  <a href="#foundations">
+                  <a href="#path">
                     <Button
                       variant="outline"
                       className="w-full h-12 text-base border-primary text-primary hover:bg-primary/5"
                     >
-                      See the Book 1 Plan
+                      See the 24-Week Path
                     </Button>
                   </a>
                   <BookOneButtons stacked />
+                  <a href={BYC_SERIES_AMAZON_URL} target="_blank" rel="noopener noreferrer">
+                    <Button variant="outline" className="w-full h-12 text-base border-primary text-primary hover:bg-primary/5">
+                      All 3 Books on Amazon
+                    </Button>
+                  </a>
+                  <a href={BYC_OMNIBUS_AMAZON_URL} target="_blank" rel="noopener noreferrer">
+                    <Button variant="outline" className="w-full h-12 text-base border-primary text-primary hover:bg-primary/5">
+                      Omnibus on Amazon: $44.99
+                    </Button>
+                  </a>
                 </div>
               </div>
               <div className="bg-slate-50 rounded-3xl p-6 md:p-8 border border-border/50 shadow-sm flex flex-col">
                 <SeriesLogo grades="7th–9th Grade" title="Argument Challenger" subtitle="Level 2 • Analytical Foundations" className="mb-6" />
                 <p className="text-sm font-bold uppercase tracking-wider text-center text-muted-foreground mb-3">
-                  In Tutoring Now • Not on TPT Yet
+                  Book 1 (Weeks 1–8) on Amazon now
                 </p>
                 <p className="text-foreground/80 mb-6 flex-grow">
-                  The series for older students, taught one-on-one with Miss
-                  Pam. It uses the same six-part process with harder topics and
-                  stronger debate skills.
+                  The series for older students. It uses the same six-part process
+                  with harder topics and stronger debate skills. Level 2, Book 1
+                  is in paperback, and Miss Pam also teaches the series one-on-one.
                 </p>
                 <div className="flex flex-col gap-3">
+                  <a href={BYC_L2_BOOK1_AMAZON_URL} target="_blank" rel="noopener noreferrer">
+                    <Button variant="outline" className="w-full h-12 text-base border-primary text-primary hover:bg-primary/5">
+                      Get Level 2, Book 1 on Amazon
+                    </Button>
+                  </a>
                   <Link to="/book-consultation">
                     <Button
                       variant="outline"
@@ -452,7 +467,7 @@ const Debate = () => {
           </section>
 
           {/* 24-week path */}
-          <section className="mb-20 md:mb-24 max-w-3xl mx-auto">
+          <section id="path" className="scroll-mt-28 mb-20 md:mb-24 max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-bold text-primary text-center">
               A 24-Week Path in Three Books
             </h2>
