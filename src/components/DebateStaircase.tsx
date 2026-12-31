@@ -189,13 +189,6 @@ function Tree({ x, y }: { x: number; y: number }) {
   );
 }
 
-const LIVE_LABELS = [
-  { n: 1, x: -222, y: -85, lines: ["From Opinions", "to Arguments"],
-    arrow: "M-205,-22 L-185,9", head: "M-179,19 L-193,9 L-182,2 Z" },
-  { n: 2, x: -170, y: -210, lines: ["From Disagreement", "to Rebuttal"],
-    arrow: "M-120,-148 L-120,26", head: "M-120,38 L-127,23 L-113,23 Z" },
-];
-
 export default function DebateStaircase() {
   const [sel, setSel] = useState(1);
   const book = BOOKS[sel - 1];
@@ -238,6 +231,19 @@ export default function DebateStaircase() {
   return (
     <div className="grid md:grid-cols-[1.4fr_1fr] gap-8 items-center">
       <div className="min-w-0">
+        {/* The books on sale, in one column, numbered to match their steps. */}
+        <ul className="mx-auto mb-4 flex w-full max-w-sm flex-col gap-2">
+          {BOOKS.filter((b) => b.amazonUrl).map((b) => (
+            <li key={b.n}>
+              <button type="button" onClick={() => setSel(b.n)} aria-pressed={sel === b.n}
+                className="flex w-full items-center gap-3 rounded-xl border border-border bg-white px-3 py-2 text-left hover:border-primary aria-pressed:border-primary">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-lg font-extrabold text-white"
+                  style={{ background: COLORS[b.stage].left }}>{b.n}</span>
+                <span className="font-bold leading-snug text-primary">{b.title}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
         <svg viewBox="-300 -395 600 735" className="w-full h-auto overflow-visible"
           role="group" aria-label="The Debate and Persuasion Series as a staircase of ten books">
           <Box x0={-0.35} y0={-0.35} x1={4.35} y1={4.35} z0={-0.4} z1={0} c={COLORS.g} />
@@ -248,18 +254,6 @@ export default function DebateStaircase() {
             GRADES 6–8
           </FaceText>
           {items.map((it) => it.node)}
-          {/* Full names of the two books on sale, each with an arrow to its step. */}
-          {LIVE_LABELS.map((l) => (
-            <g key={l.n} onClick={() => setSel(l.n)} className="cursor-pointer" aria-hidden="true">
-              <text x={l.x} y={l.y} textAnchor="middle" fill={INK}>
-                <tspan x={l.x} fontSize={16} fontWeight={800} fill="#2F8F83" letterSpacing={1.5}>BOOK {l.n}</tspan>
-                <tspan x={l.x} dy={25} fontSize={21} fontWeight={800}>{l.lines[0]}</tspan>
-                <tspan x={l.x} dy={25} fontSize={21} fontWeight={800}>{l.lines[1]}</tspan>
-              </text>
-              <path d={l.arrow} fill="none" stroke={INK} strokeWidth={2.5} strokeLinecap="round" />
-              <path d={l.head} fill={INK} />
-            </g>
-          ))}
         </svg>
         <p className="text-center text-sm text-muted-foreground">Tap a step to see its book</p>
       </div>
