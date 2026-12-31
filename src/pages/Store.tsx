@@ -303,6 +303,9 @@ const Store = () => {
             built by a tutor with almost 15 years of experience. Get printable PDFs on
             Teachers Pay Teachers, and {amazonCount} titles on Amazon.
           </p>
+          <p className="mt-4 text-lg md:text-xl font-semibold text-primary leading-relaxed">
+            I created and developed the items in this store for my students. They were my inspiration.
+          </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={TPT_STORE_URL}
