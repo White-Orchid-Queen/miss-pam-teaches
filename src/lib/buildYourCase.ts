@@ -20,3 +20,9 @@ export const REBUTTAL_AMAZON_URL = "https://www.amazon.com/dp/B0HV325TQB";
 
 /** Level 1, Book 3 (Weeks 17–24): Amazon paperback. */
 export const BYC_BOOK3_AMAZON_URL = "https://www.amazon.com/dp/B0HVYVPK81";
+
+/** Level 1, Book 2 (Weeks 9–16): Amazon paperback. */
+export const BYC_BOOK2_AMAZON_URL = "https://www.amazon.com/dp/B0HSLT2C5J";
+
+/** Complete Level 1, Books 1–3 (Weeks 1–24): Amazon paperback. */
+export const BYC_OMNIBUS_AMAZON_URL = "https://www.amazon.com/dp/B0HX4WLY33";

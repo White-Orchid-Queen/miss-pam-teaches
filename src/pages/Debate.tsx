@@ -8,7 +8,9 @@ import LessonOneTry from "@/components/LessonOneTry";
 import {
   BYC_BOOK1_AMAZON_URL,
   BYC_BOOK1_TPT_URL,
+  BYC_BOOK2_AMAZON_URL,
   BYC_BOOK3_AMAZON_URL,
+  BYC_OMNIBUS_AMAZON_URL,
   FOTA_AMAZON_URL,
 } from "@/lib/buildYourCase";
 import {
@@ -545,7 +547,7 @@ const Debate = () => {
           <section id="strengthen" className="mb-20 md:mb-24 scroll-mt-28">
             <div className="text-center max-w-3xl mx-auto mb-12">
               <span className="bg-primary/10 text-primary text-sm font-bold px-4 py-1.5 rounded-full">
-                Argument Builder • Book 2 • Weeks 9–16 • Coming Soon
+                Argument Builder • Book 2 • Weeks 9–16 • Available Now
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-primary mt-6 mb-4">
                 Strengthen the Case
@@ -554,6 +556,9 @@ const Debate = () => {
                 Students keep the same six-part process and use it on their
                 own, while each week adds a harder reasoning or evidence skill.
               </p>
+              <a href={BYC_BOOK2_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
+                Get Book 2 on Amazon
+              </a>
             </div>
             <ol className="relative max-w-3xl mx-auto space-y-4 before:absolute before:left-6 before:top-6 before:bottom-6 before:w-0.5 before:bg-primary/10">
               {ladder.map(({ weeks, name, text, Icon }) => (
@@ -593,6 +598,11 @@ const Debate = () => {
               <a href={BYC_BOOK3_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
                 Get Book 3 on Amazon
               </a>
+              <p className="mt-4">
+                <a href={BYC_OMNIBUS_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline">
+                  Or get all three books in one volume
+                </a>
+              </p>
             </div>
           </section>
 
