@@ -200,13 +200,13 @@ const ProductCard = ({ product }: { product: Product }) => {
 };
 
 const SENTINEL_TEAMS = [
-  { icon: "🚗", name: "Transportation", text: "Nova and Pip keep the flying cars safe and running." },
-  { icon: "⚡", name: "Power Grid (coming soon)", text: "Jolt and Bolt manage the city's power." },
-  { icon: "🌿", name: "Living City", text: "Flora and Nectar watch over bio-fluctuations, plants and animals." },
+  { icon: "🚗", name: "Transportation", text: "Nova and Pip support travelers and keep the flying cars safe and running." },
+  { icon: "⚡", name: "Power Grid (coming soon)", text: "Jolt and Bolt support the power grid and keep the city running." },
+  { icon: "🌿", name: "Living City", text: "Flora and Nectar support the city's plants, animals and bio-fluctuations." },
   {
     icon: "🌀",
     name: "The Black Hole",
-    text: "Prism lives within it. Her assistant, Flicker, carries messages between the beings inside and outside.",
+    text: "Prism supports the city from within it. Her assistant, Flicker, carries messages between the beings inside and outside.",
   },
 ];
 
@@ -227,7 +227,7 @@ const NeonValeCharacters = () => (
     <figcaption className="p-5 md:p-8 text-center">
       <h3 className="text-2xl md:text-3xl font-bold text-primary">Neon Vale</h3>
       <p className="mt-2 text-lg text-slate-600">
-        A futuristic city protected by AI Sentinels.
+        A futuristic city supported by AI Sentinels and their helpers.
       </p>
       <dl className="mt-6 grid gap-4 sm:grid-cols-2 text-left">
         {SENTINEL_TEAMS.map((t) => (
