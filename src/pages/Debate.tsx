@@ -8,6 +8,7 @@ import LessonOneTry from "@/components/LessonOneTry";
 import {
   BYC_BOOK1_AMAZON_URL,
   BYC_BOOK1_TPT_URL,
+  BYC_BOOK3_AMAZON_URL,
   FOTA_AMAZON_URL,
 } from "@/lib/buildYourCase";
 import {
@@ -579,7 +580,7 @@ const Debate = () => {
           <section id="defend" className="mb-20 md:mb-24 scroll-mt-28">
             <div className="text-center max-w-3xl mx-auto">
               <span className="bg-primary/10 text-primary text-sm font-bold px-4 py-1.5 rounded-full">
-                Argument Builder • Book 3 • Weeks 17–24 • Coming Later
+                Argument Builder • Book 3 • Weeks 17–24 • Available Now
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-primary mt-6 mb-4">
                 Defend the Case
@@ -589,6 +590,9 @@ const Debate = () => {
                 they test their argument against new situations, qualify their
                 claim, propose a fair exception, and defend their case out loud.
               </p>
+              <a href={BYC_BOOK3_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">
+                Get Book 3 on Amazon
+              </a>
             </div>
           </section>
 

@@ -17,3 +17,6 @@ export const FOTA_AMAZON_URL = "https://www.amazon.com/dp/B0HRL29KZM";
 
 /** From Disagreement to Rebuttal: Book 2 of the Debate and Persuasion Series (Amazon paperback). */
 export const REBUTTAL_AMAZON_URL = "https://www.amazon.com/dp/B0HV325TQB";
+
+/** Level 1, Book 3 (Weeks 17–24): Amazon paperback. */
+export const BYC_BOOK3_AMAZON_URL = "https://www.amazon.com/dp/B0HVYVPK81";
