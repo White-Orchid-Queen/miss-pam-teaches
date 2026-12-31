@@ -26,3 +26,6 @@ export const BYC_BOOK2_AMAZON_URL = "https://www.amazon.com/dp/B0HSLT2C5J";
 
 /** Complete Level 1, Books 1–3 (Weeks 1–24): Amazon paperback. */
 export const BYC_OMNIBUS_AMAZON_URL = "https://www.amazon.com/dp/B0HX4WLY33";
+
+/** Amazon series page for Build Your Case: Level 1 (all three books). */
+export const BYC_SERIES_AMAZON_URL = "https://www.amazon.com/dp/B0HRNBHRH2?binding=paperback";

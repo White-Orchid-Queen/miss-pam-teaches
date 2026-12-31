@@ -11,6 +11,7 @@ import {
   BYC_BOOK2_AMAZON_URL,
   BYC_BOOK3_AMAZON_URL,
   BYC_OMNIBUS_AMAZON_URL,
+  BYC_SERIES_AMAZON_URL,
   FOTA_AMAZON_URL,
 } from "@/lib/buildYourCase";
 import {
@@ -601,6 +602,10 @@ const Debate = () => {
               <p className="mt-4">
                 <a href={BYC_OMNIBUS_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline">
                   Or get all three books in one volume
+                </a>
+                <span className="mx-2 text-slate-400" aria-hidden="true">|</span>
+                <a href={BYC_SERIES_AMAZON_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline">
+                  See the Level 1 series on Amazon
                 </a>
               </p>
             </div>
