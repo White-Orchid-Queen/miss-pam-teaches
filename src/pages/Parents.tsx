@@ -56,6 +56,21 @@ const Parents = () => {
             </p>
           </header>
 
+          <section>
+            <h2 className={heading}>How assignments are chosen</h2>
+            <p className={text}>
+              Students start slowly. The work increases gradually, based on their reading, writing and
+              grammar abilities and the time they have to read and write essays.
+            </p>
+            <p className={text}>As a student is ready for more, their assignments can include:</p>
+            <ul className={`${text} list-disc space-y-2 pl-6`}>
+              <li>Books: 1 to 3 chapters at their reading level</li>
+              <li>Science: grade-level chapters with a writing assignment</li>
+              <li>Creative writing assignments</li>
+              <li>World history: reading and writing</li>
+            </ul>
+          </section>
+
           {levels.map((level) => (
             <section key={level.title} className="mt-10">
               <h2 className={heading}>{level.title}</h2>
