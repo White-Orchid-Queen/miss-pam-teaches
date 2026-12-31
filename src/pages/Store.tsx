@@ -206,7 +206,7 @@ const SENTINEL_TEAMS = [
   {
     icon: "🌀",
     name: "The Black Hole",
-    text: "Prism supports the city from within it. Her assistant, Flicker, carries messages between the beings inside and outside.",
+    text: "Prism supports the city from within it. Her assistant, Flicker, carries messages between the beings inside and outside. The Sentinels meet them in Chapter 1, and Prism and Flicker join the team.",
   },
 ];
 
