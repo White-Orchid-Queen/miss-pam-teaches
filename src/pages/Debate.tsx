@@ -484,7 +484,7 @@ const Debate = () => {
               </a>
             </div>
             <p className="mt-4 text-center text-foreground/80">
-              The omnibus is $44.99, compared with $59.97 for the three workbooks bought separately in paperback. You save $14.98.
+              The omnibus has the same work as the three workbooks. It is $44.99, compared with $59.97 for the three workbooks bought separately in paperback. You save $14.98.
             </p>
           </section>
 
