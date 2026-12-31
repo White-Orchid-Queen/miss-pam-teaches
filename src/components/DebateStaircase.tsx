@@ -33,7 +33,7 @@ const BOOKS: Book[] = [
   { n: 1, title: "From Opinions to Arguments", stage: "t", amazonUrl: FOTA_AMAZON_URL, icon: "bubble",
     tag: "From “I think” to “here is why.”",
     desc: "A hands-on argument writing workbook. Students turn a plain opinion into a clear claim, support it with a reason, and explain their thinking." },
-  { n: 2, title: "Rebuttal", stage: "t", amazonUrl: REBUTTAL_AMAZON_URL, icon: "shield",
+  { n: 2, title: "From Disagreement to Rebuttal", stage: "t", amazonUrl: REBUTTAL_AMAZON_URL, icon: "shield",
     tag: "Answer the person who disagrees.", desc: "How to answer someone who disagrees with you." },
   { n: 3, title: "Fallacies", stage: "t", icon: "fish",
     tag: "Spot the broken reasoning.",
@@ -189,6 +189,13 @@ function Tree({ x, y }: { x: number; y: number }) {
   );
 }
 
+const LIVE_LABELS = [
+  { n: 1, x: -222, y: -85, lines: ["From Opinions", "to Arguments"],
+    arrow: "M-205,-22 L-185,9", head: "M-179,19 L-193,9 L-182,2 Z" },
+  { n: 2, x: -170, y: -210, lines: ["From Disagreement", "to Rebuttal"],
+    arrow: "M-120,-148 L-120,26", head: "M-120,38 L-127,23 L-113,23 Z" },
+];
+
 export default function DebateStaircase() {
   const [sel, setSel] = useState(1);
   const book = BOOKS[sel - 1];
@@ -241,6 +248,18 @@ export default function DebateStaircase() {
             GRADES 6–8
           </FaceText>
           {items.map((it) => it.node)}
+          {/* Full names of the two books on sale, each with an arrow to its step. */}
+          {LIVE_LABELS.map((l) => (
+            <g key={l.n} onClick={() => setSel(l.n)} className="cursor-pointer" aria-hidden="true">
+              <text x={l.x} y={l.y} textAnchor="middle" fill={INK}>
+                <tspan x={l.x} fontSize={16} fontWeight={800} fill="#2F8F83" letterSpacing={1.5}>BOOK {l.n}</tspan>
+                <tspan x={l.x} dy={25} fontSize={21} fontWeight={800}>{l.lines[0]}</tspan>
+                <tspan x={l.x} dy={25} fontSize={21} fontWeight={800}>{l.lines[1]}</tspan>
+              </text>
+              <path d={l.arrow} fill="none" stroke={INK} strokeWidth={2.5} strokeLinecap="round" />
+              <path d={l.head} fill={INK} />
+            </g>
+          ))}
         </svg>
         <p className="text-center text-sm text-muted-foreground">Tap a step to see its book</p>
       </div>
