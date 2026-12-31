@@ -1,3 +1,4 @@
+import "@fontsource/dancing-script/700.css";
 import { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { track } from "@vercel/analytics";
@@ -303,7 +304,7 @@ const Store = () => {
             built by a tutor with almost 15 years of experience. Get printable PDFs on
             Teachers Pay Teachers, and {amazonCount} titles on Amazon.
           </p>
-          <p className="mt-4 text-lg md:text-xl font-semibold text-primary leading-relaxed">
+          <p className="mt-6 font-['Dancing_Script'] text-3xl md:text-4xl font-bold text-primary leading-snug">
             I created and developed the items in this store for my students. They were my inspiration. The world will open up for them.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
