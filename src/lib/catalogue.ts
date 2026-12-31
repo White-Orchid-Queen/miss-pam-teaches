@@ -323,7 +323,7 @@ export const PRODUCTS: Product[] = [
     price: "$44.99",
     pages: 313,
     blurb:
-      "Three books in one volume: a full 24 weeks of argument writing, from learning the six parts of a strong argument to defending a case out loud. Save $14.98 compared with buying the three paperbacks separately.",
+      "The same work as the three-workbook series, in one volume: a full 24 weeks of argument writing, from learning the six parts of a strong argument to defending a case out loud. Save $14.98 compared with buying the three paperbacks separately.",
     details: ["Weeks 1–24", "Books 1, 2 and 3 in one volume"],
     amazonUrl: BYC_OMNIBUS_AMAZON_URL,
   },
