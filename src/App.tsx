@@ -21,6 +21,7 @@ import SatPrep from "./pages/SatPrep";
 import Debate from "./pages/Debate";
 import Homeschool2027 from "./pages/Homeschool2027";
 import Parents from "./pages/Parents";
+import Videos from "./pages/Videos";
 
 const queryClient = new QueryClient();
 
@@ -50,6 +51,7 @@ const App = () => (
           <Route path="/debate" element={<Debate />} />
           <Route path="/book-consultation" element={<BookConsultation />} />
           <Route path="/parents" element={<Parents />} />
+          <Route path="/videos" element={<Videos />} />
           {/* Landing page for the 2027 homeschool convention QR code. Not in the menu. */}
           <Route path="/homeschool-2027" element={<Homeschool2027 />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
