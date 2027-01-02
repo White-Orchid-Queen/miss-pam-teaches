@@ -314,6 +314,18 @@ const FifteenMinuteSessions = () => {
             </Button>
           </section>
 
+          <section className="mt-12 rounded-2xl border border-slate-200 p-7">
+            <h2 className="text-2xl font-bold text-primary">
+              Practice matters
+            </h2>
+            <p className="mt-3 text-lg leading-relaxed text-slate-700">
+              If students don't practice the work, or do it right before the
+              lesson, you will see very little improvement. The SAT has a strong
+              track record of predicting success in college, so these skills are
+              worth building steadily.
+            </p>
+          </section>
+
           <section id="ask" className="mt-12 scroll-mt-24">
             <h2 className="text-center text-3xl font-bold text-primary">
               Want to try it, talk, or schedule a time?
