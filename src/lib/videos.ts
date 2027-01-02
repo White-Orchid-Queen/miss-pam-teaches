@@ -27,7 +27,7 @@ export const PLATFORMS: Platform[] = [
   { id: "instagram", name: "Instagram", profileUrl: "", videos: [] },
   { id: "tiktok", name: "TikTok", profileUrl: "", videos: [] },
   { id: "x", name: "X", profileUrl: "", videos: [] },
-  { id: "telegram", name: "Telegram", profileUrl: "https://t.me/SAT1600Online", note: "Live SAT sessions are on Telegram.", videos: [] },
+  { id: "telegram", name: "Telegram", profileUrl: "https://t.me/SAT1600Online", note: "Live SAT sessions are on X and Telegram.", videos: [] },
 ];
 
 /** The video id of a YouTube watch, Shorts or youtu.be link, or null. */
