@@ -133,7 +133,7 @@ const intensives = [
 const skills = [
   {
     title: "Reading",
-    text: "Short passages and prompts that help your child understand what they read and explain it.",
+    text: "Short passages at your child\'s level, not dense ones. Your child practices saying the main idea in their own words.",
   },
   {
     title: "Writing",
