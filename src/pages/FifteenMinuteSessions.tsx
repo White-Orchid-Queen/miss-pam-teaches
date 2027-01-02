@@ -177,6 +177,25 @@ const FifteenMinuteSessions = () => {
             </p>
           </section>
 
+          <section className="mt-12 rounded-2xl bg-slate-50 p-7 text-center">
+            <h2 className="text-2xl font-bold text-primary">
+              Interested in an intensive packet?
+            </h2>
+            <p className="mt-3 text-lg text-slate-600">
+              Tell me which one you'd like. I'm gathering interest before I make
+              them.
+            </p>
+            <ul className="mt-4 space-y-1 text-lg font-semibold text-primary">
+              <li>Algebra Intensive</li>
+              <li>Advanced Algebra Intensive</li>
+              <li>Geometry Intensive</li>
+              <li>Statistics and Probability Intensive</li>
+            </ul>
+            <Button asChild size="lg" variant="outline" className="mt-6">
+              <a href="#ask">Ask about a packet</a>
+            </Button>
+          </section>
+
           <section id="ask" className="mt-12 scroll-mt-24">
             <h2 className="text-center text-3xl font-bold text-primary">
               Want to try it, talk, or schedule a time?
