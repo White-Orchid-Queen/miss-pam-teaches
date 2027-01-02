@@ -38,49 +38,94 @@ const mathSteps = [
   },
 ];
 
-/** One planned packet for each SAT Math domain, with the skills inside it. */
+/** One planned packet for each SAT Math domain, with each skill and its question types. */
 const intensives = [
   {
     name: "Algebra Intensive",
     domain: "Algebra",
     skills: [
-      "Linear equations in one variable",
-      "Linear functions",
-      "Linear equations in two variables",
-      "Systems of two linear equations",
-      "Linear inequalities",
+      [
+        "Linear equations in one variable",
+        "Solving; no solution or infinitely many; word problems",
+      ],
+      [
+        "Linear functions",
+        "Slope and intercept; building a function; reading tables and graphs",
+      ],
+      [
+        "Linear equations in two variables",
+        "Forms of a line; parallel and perpendicular lines; modeling",
+      ],
+      [
+        "Systems of two linear equations",
+        "Substitution and elimination; number of solutions; word problems",
+      ],
+      ["Linear inequalities", "Solving; graphing regions; writing constraints"],
     ],
   },
   {
     name: "Advanced Algebra Intensive",
     domain: "Advanced Math",
     skills: [
-      "Nonlinear functions",
-      "Nonlinear equations and systems",
-      "Equivalent expressions",
+      [
+        "Nonlinear functions",
+        "Quadratics; exponential growth and decay; graph features",
+      ],
+      [
+        "Nonlinear equations and systems",
+        "Quadratic equations; radical and rational equations; line and curve systems",
+      ],
+      [
+        "Equivalent expressions",
+        "Exponent rules; factoring; rational expressions",
+      ],
     ],
   },
   {
     name: "Geometry Intensive",
     domain: "Geometry and Trigonometry",
     skills: [
-      "Area and volume",
-      "Lines, angles and triangles",
-      "Right triangles and trigonometry",
-      "Circles",
+      ["Area and volume", "Area and perimeter; volume of solids; scale factor"],
+      [
+        "Lines, angles and triangles",
+        "Angle relationships; similar and congruent triangles",
+      ],
+      [
+        "Right triangles and trigonometry",
+        "Pythagorean theorem; special right triangles; sine, cosine and tangent",
+      ],
+      [
+        "Circles",
+        "Circle equations; arcs and sectors; central and inscribed angles",
+      ],
     ],
   },
   {
     name: "Statistics and Probability Intensive",
     domain: "Problem-Solving and Data Analysis",
     skills: [
-      "Ratios, rates, proportions and units",
-      "Percentages",
-      "One-variable data",
-      "Two-variable data and scatterplots",
-      "Probability and conditional probability",
-      "Inference and margin of error",
-      "Evaluating statistical claims",
+      [
+        "Ratios, rates, proportions and units",
+        "Ratios; unit rates; unit conversion",
+      ],
+      ["Percentages", "Percent of a number; percent change; repeated percents"],
+      [
+        "One-variable data",
+        "Mean and median; range and standard deviation; reading data displays",
+      ],
+      [
+        "Two-variable data and scatterplots",
+        "Lines of best fit; linear or exponential models; predictions",
+      ],
+      [
+        "Probability and conditional probability",
+        "Simple probability; two-way tables",
+      ],
+      [
+        "Inference and margin of error",
+        "Estimating from a sample; margin of error",
+      ],
+      ["Evaluating statistical claims", "Random sampling; cause and effect"],
     ],
   },
 ];
@@ -176,10 +221,13 @@ const FifteenMinuteSessions = () => {
           </section>
 
           <section className="mt-12 rounded-2xl bg-amber-50 p-7">
-            <h2 className="text-2xl font-bold text-primary">Hi, I'm Miss Pam.</h2>
+            <h2 className="text-2xl font-bold text-primary">
+              Hi, I'm Miss Pam.
+            </h2>
             <p className="mt-3 text-lg leading-relaxed text-slate-700">
               I've tutored for almost 15 years in math, reading, writing and
-              debate. My goal is simple: clear steps that help kids feel capable.
+              debate. My goal is simple: clear steps that help kids feel
+              capable.
             </p>
           </section>
 
@@ -229,8 +277,8 @@ const FifteenMinuteSessions = () => {
               Interested in an intensive packet?
             </h2>
             <p className="mt-3 text-lg text-slate-600">
-              Tell me which one you'd like. I'm gathering interest before I make
-              them.
+              Tap a skill to see its question types, then tell me which packet
+              you'd like. I'm gathering interest before I make them.
             </p>
             <p className="mt-3 text-lg text-slate-600">
               Each planned set has a 50-question test, solutions and practice
@@ -250,11 +298,14 @@ const FifteenMinuteSessions = () => {
                   <p className="text-sm font-semibold text-slate-500">
                     Domain: {packet.domain}
                   </p>
-                  <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-600">
-                    {packet.skills.map((skill) => (
-                      <li key={skill}>{skill}</li>
+                  <div className="mt-2 space-y-1 text-slate-600">
+                    {packet.skills.map(([skill, types]) => (
+                      <details key={skill}>
+                        <summary className="cursor-pointer">{skill}</summary>
+                        <p className="pb-2 pl-4 text-sm">{types}</p>
+                      </details>
                     ))}
-                  </ul>
+                  </div>
                 </article>
               ))}
             </div>
