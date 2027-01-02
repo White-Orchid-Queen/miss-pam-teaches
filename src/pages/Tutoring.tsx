@@ -46,7 +46,7 @@ const Tutoring = () => {
     },
     {
       service: "SAT Preparation",
-      rate: "$75/hour",
+      rate: "$80/hour",
     },
   ];
 
