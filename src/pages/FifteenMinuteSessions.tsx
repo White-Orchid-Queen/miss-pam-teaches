@@ -52,6 +52,10 @@ const FifteenMinuteSessions = () => {
               <p className="mt-2 text-xl font-semibold text-slate-700">
                 Four 15-minute sessions
               </p>
+              <p className="mt-2 text-base text-slate-600">
+                Single sessions: $25 for 15 minutes, $40 for 30 minutes, $70 for
+                an hour.
+              </p>
               <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
                 <Button asChild size="lg" className="h-14 px-6 text-lg">
                   <a href="#ask">Try it, talk or schedule</a>
