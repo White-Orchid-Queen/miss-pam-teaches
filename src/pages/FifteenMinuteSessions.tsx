@@ -9,8 +9,34 @@ const CONSULTATION_FORM_ID = "C8nHmdMX1y6Jm1l78IUm";
 const SAMPLE_PACKET_URL =
   "https://vibe.filesafe.space/1778675984868425758/attachments/30444981-e678-4182-90fb-b8a31d7c5a94.png";
 
-/** The paid SAT Math assessment on Gumroad. */
-const SAT_ASSESSMENT_URL = "https://1600sat.gumroad.com/l/1600SAT";
+/** Math options, from the lowest cost up. */
+const TPT = "https://www.teacherspayteachers.com/Product/";
+const mathSteps = [
+  {
+    title: "SAT Math Diagnostic, Level 1: free",
+    text: "Check the foundations and find what to improve.",
+    action: "Get Level 1",
+    href: `${TPT}Free-SAT-Math-Diagnostic-Level-1-Foundations-Check-Find-What-to-Improve-16752710`,
+  },
+  {
+    title: "SAT Math Diagnostic, Level 2: $3",
+    text: "Harder, SAT-level questions.",
+    action: "Get Level 2",
+    href: `${TPT}SAT-Math-Diagnostic-Level-2-Real-SAT-Level-Questions-How-to-Improve-18270400`,
+  },
+  {
+    title: "Workbooks on Amazon",
+    text: "Algebra 1 practice to work through at home, including Florida EOC and Texas STAAR review.",
+    action: "See the workbooks",
+    href: "/store#florida",
+  },
+  {
+    title: "One-on-one SAT Math assessment: $45",
+    text: "Do one module in 35 minutes, then we meet on Zoom for 30 minutes to go over your errors. Includes a two-page report and a 10-minute video.",
+    action: "Get the assessment",
+    href: "https://1600sat.gumroad.com/l/1600SAT",
+  },
+];
 
 const skills = [
   {
@@ -110,26 +136,36 @@ const FifteenMinuteSessions = () => {
             </p>
           </section>
 
-          <section className="mt-12 rounded-2xl border border-slate-200 p-7 text-center">
-            <h2 className="text-2xl font-bold text-primary">
-              Preparing for SAT Math?
+          <section className="mt-12 rounded-2xl border border-slate-200 p-7">
+            <h2 className="text-center text-2xl font-bold text-primary">
+              Math help at every budget
             </h2>
-            <p className="mt-3 text-lg leading-relaxed text-slate-600">
-              Find out what is costing you points. Do one SAT Math module in 35
-              minutes, then meet with me on Zoom for 30 minutes to go over your
-              errors. You also get a two-page report and a 10-minute video on
-              what to fix first.
-            </p>
-            <Button asChild size="lg" className="mt-6 h-14 px-6 text-lg">
-              <a
-                href={SAT_ASSESSMENT_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Get the $45 assessment
-              </a>
-            </Button>
-            <p className="mt-4">
+            <ul className="mt-5 divide-y divide-slate-200">
+              {mathSteps.map((step) => (
+                <li
+                  key={step.title}
+                  className="flex flex-col gap-2 py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
+                >
+                  <div>
+                    <h3 className="text-lg font-bold text-primary">
+                      {step.title}
+                    </h3>
+                    <p className="leading-relaxed text-slate-600">
+                      {step.text}
+                    </p>
+                  </div>
+                  <a
+                    href={step.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="shrink-0 font-semibold text-primary underline underline-offset-4"
+                  >
+                    {step.action}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-2 text-center">
               <a
                 href="https://1600sat.online/free-diagnostic"
                 target="_blank"
