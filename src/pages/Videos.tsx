@@ -38,6 +38,7 @@ const Videos = () => {
                   </a>
                 )}
               </div>
+              {p.note && <p className="mt-2 text-lg text-slate-600">{p.note}</p>}
               <ul className="mt-4 grid gap-4 sm:grid-cols-2">
                 {p.videos.map((v) => {
                   const id = p.id === "youtube" ? youtubeId(v.url) : null;
