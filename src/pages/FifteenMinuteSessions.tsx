@@ -1,0 +1,134 @@
+import { Navbar, Footer } from "@/components/landing/LandingComponents";
+import GhlFormEmbed from "@/components/GhlFormEmbed";
+import { Button } from "@/components/ui/button";
+import { useSEO } from "@/hooks/use-seo";
+
+/** Same form as /book-consultation. */
+const CONSULTATION_FORM_ID = "C8nHmdMX1y6Jm1l78IUm";
+/** The same free sample packet that the Grammar page offers. */
+const SAMPLE_PACKET_URL =
+  "https://vibe.filesafe.space/1778675984868425758/attachments/30444981-e678-4182-90fb-b8a31d7c5a94.png";
+
+const skills = [
+  {
+    title: "Reading",
+    text: "Short passages and prompts that help your child understand what they read and explain it.",
+  },
+  {
+    title: "Writing",
+    text: "Feedback on your child's writing, with clear next steps to make it stronger.",
+  },
+  {
+    title: "Grammar",
+    text: "Sentences, punctuation and usage, practiced in your child's own writing.",
+  },
+];
+
+const FifteenMinuteSessions = () => {
+  useSEO(
+    "15-Minute Reading, Writing & Grammar Sessions | Miss Pam Teaches",
+    "One short session a week in reading, writing and grammar with Miss Pam. Four 15-minute sessions for $100.",
+  );
+
+  return (
+    <div className="min-h-screen bg-white font-sans antialiased">
+      <Navbar />
+      <main className="pt-28 pb-24">
+        <div className="container mx-auto max-w-3xl px-4">
+          <header className="py-10 text-center">
+            <p className="text-sm font-semibold uppercase tracking-widest text-[hsl(var(--academic-gold))]">
+              Reading · Writing · Grammar
+            </p>
+            <h1 className="mt-3 text-4xl font-bold leading-tight text-primary md:text-6xl">
+              15 minutes a week with Miss Pam
+            </h1>
+            <p className="mt-6 text-xl leading-relaxed text-slate-600">
+              One short, focused session each week to keep your child's reading,
+              writing and grammar moving forward.
+            </p>
+
+            <div className="mt-8 rounded-2xl border-4 border-[hsl(var(--academic-gold))] p-6">
+              <p className="text-5xl font-bold text-primary">$100</p>
+              <p className="mt-2 text-xl font-semibold text-slate-700">
+                Four 15-minute sessions
+              </p>
+              <p className="mt-2 text-base text-slate-600">
+                Single sessions: $25 for 15 minutes, $40 for 30 minutes, $70 for
+                an hour.
+              </p>
+              <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+                <Button asChild size="lg" className="h-14 px-6 text-lg">
+                  <a href="#ask">Try it, talk or schedule</a>
+                </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="h-14 px-6 text-lg"
+                >
+                  <a
+                    href={SAMPLE_PACKET_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    See a free sample
+                  </a>
+                </Button>
+              </div>
+            </div>
+          </header>
+
+          <section>
+            <h2 className="text-center text-3xl font-bold text-primary">
+              What we work on
+            </h2>
+            <div className="mt-6 grid gap-4 md:grid-cols-3">
+              {skills.map((skill) => (
+                <article
+                  key={skill.title}
+                  className="rounded-2xl border border-slate-200 bg-slate-50 p-6"
+                >
+                  <h3 className="text-xl font-bold text-primary">
+                    {skill.title}
+                  </h3>
+                  <p className="mt-2 leading-relaxed text-slate-600">
+                    {skill.text}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+
+          <section className="mt-12 rounded-2xl bg-amber-50 p-7">
+            <h2 className="text-2xl font-bold text-primary">Hi, I'm Miss Pam.</h2>
+            <p className="mt-3 text-lg leading-relaxed text-slate-700">
+              I've tutored for almost 15 years in math, reading, writing and
+              debate. My goal is simple: clear steps that help kids feel capable.
+            </p>
+          </section>
+
+          <section id="ask" className="mt-12 scroll-mt-24">
+            <h2 className="text-center text-3xl font-bold text-primary">
+              Want to try it, talk, or schedule a time?
+            </h2>
+            <p className="mt-3 text-center text-lg text-slate-600">
+              Fill out the form to ask a question or set up an appointment. Let
+              me know you're interested in the 15-minute sessions.
+            </p>
+            <div className="mt-6 rounded-2xl border border-slate-100 bg-slate-50 p-4 md:p-6">
+              <GhlFormEmbed
+                formId={CONSULTATION_FORM_ID}
+                notrack
+                title="15-minute sessions: questions and appointments"
+                className="w-full"
+              />
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+export default FifteenMinuteSessions;

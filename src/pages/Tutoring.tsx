@@ -34,7 +34,15 @@ const Tutoring = () => {
   const rates = [
     {
       service: "Reading & Writing (Grades 4–9)",
-      rate: "$60/hour",
+      rate: "$70/hour",
+    },
+    {
+      service: "Reading & Writing, 30 minutes",
+      rate: "$40",
+    },
+    {
+      service: "Reading, Writing & Grammar, 15 minutes",
+      rate: "$25",
     },
     {
       service: "SAT Preparation",
