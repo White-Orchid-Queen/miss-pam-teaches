@@ -38,6 +38,53 @@ const mathSteps = [
   },
 ];
 
+/** One planned packet for each SAT Math domain, with the skills inside it. */
+const intensives = [
+  {
+    name: "Algebra Intensive",
+    domain: "Algebra",
+    skills: [
+      "Linear equations in one variable",
+      "Linear functions",
+      "Linear equations in two variables",
+      "Systems of two linear equations",
+      "Linear inequalities",
+    ],
+  },
+  {
+    name: "Advanced Algebra Intensive",
+    domain: "Advanced Math",
+    skills: [
+      "Nonlinear functions",
+      "Nonlinear equations and systems",
+      "Equivalent expressions",
+    ],
+  },
+  {
+    name: "Geometry Intensive",
+    domain: "Geometry and Trigonometry",
+    skills: [
+      "Area and volume",
+      "Lines, angles and triangles",
+      "Right triangles and trigonometry",
+      "Circles",
+    ],
+  },
+  {
+    name: "Statistics and Probability Intensive",
+    domain: "Problem-Solving and Data Analysis",
+    skills: [
+      "Ratios, rates, proportions and units",
+      "Percentages",
+      "One-variable data",
+      "Two-variable data and scatterplots",
+      "Probability and conditional probability",
+      "Inference and margin of error",
+      "Evaluating statistical claims",
+    ],
+  },
+];
+
 const skills = [
   {
     title: "Reading",
@@ -191,12 +238,26 @@ const FifteenMinuteSessions = () => {
               work through on your own. Want a live review with me? Add 30
               minutes for $40.
             </p>
-            <ul className="mt-4 space-y-1 text-lg font-semibold text-primary">
-              <li>Algebra Intensive</li>
-              <li>Advanced Algebra Intensive</li>
-              <li>Geometry Intensive</li>
-              <li>Statistics and Probability Intensive</li>
-            </ul>
+            <div className="mt-5 grid gap-4 text-left sm:grid-cols-2">
+              {intensives.map((packet) => (
+                <article
+                  key={packet.name}
+                  className="rounded-xl border border-slate-200 bg-white p-5"
+                >
+                  <h3 className="text-lg font-bold text-primary">
+                    {packet.name}
+                  </h3>
+                  <p className="text-sm font-semibold text-slate-500">
+                    Domain: {packet.domain}
+                  </p>
+                  <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-600">
+                    {packet.skills.map((skill) => (
+                      <li key={skill}>{skill}</li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
             <Button asChild size="lg" variant="outline" className="mt-6">
               <a href="#ask">Ask about a packet</a>
             </Button>
