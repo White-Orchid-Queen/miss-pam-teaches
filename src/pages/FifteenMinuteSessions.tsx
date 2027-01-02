@@ -9,6 +9,9 @@ const CONSULTATION_FORM_ID = "C8nHmdMX1y6Jm1l78IUm";
 const SAMPLE_PACKET_URL =
   "https://vibe.filesafe.space/1778675984868425758/attachments/30444981-e678-4182-90fb-b8a31d7c5a94.png";
 
+/** The paid SAT Math assessment on Gumroad. */
+const SAT_ASSESSMENT_URL = "https://1600sat.gumroad.com/l/1600SAT";
+
 const skills = [
   {
     title: "Reading",
@@ -105,6 +108,27 @@ const FifteenMinuteSessions = () => {
               I've tutored for almost 15 years in math, reading, writing and
               debate. My goal is simple: clear steps that help kids feel capable.
             </p>
+          </section>
+
+          <section className="mt-12 rounded-2xl border border-slate-200 p-7 text-center">
+            <h2 className="text-2xl font-bold text-primary">
+              Preparing for SAT Math?
+            </h2>
+            <p className="mt-3 text-lg leading-relaxed text-slate-600">
+              Find out what is costing you points. Do one SAT Math module in 35
+              minutes, then meet with me on Zoom for 30 minutes to go over your
+              errors. You also get a two-page report and a 10-minute video on
+              what to fix first.
+            </p>
+            <Button asChild size="lg" className="mt-6 h-14 px-6 text-lg">
+              <a
+                href={SAT_ASSESSMENT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get the $45 assessment
+              </a>
+            </Button>
           </section>
 
           <section id="ask" className="mt-12 scroll-mt-24">
