@@ -129,6 +129,16 @@ const FifteenMinuteSessions = () => {
                 Get the $45 assessment
               </a>
             </Button>
+            <p className="mt-4">
+              <a
+                href="https://1600sat.online/free-diagnostic#products"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-primary underline underline-offset-4"
+              >
+                See all my SAT Math options
+              </a>
+            </p>
           </section>
 
           <section id="ask" className="mt-12 scroll-mt-24">
