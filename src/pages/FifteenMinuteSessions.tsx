@@ -185,6 +185,12 @@ const FifteenMinuteSessions = () => {
               Tell me which one you'd like. I'm gathering interest before I make
               them.
             </p>
+            <p className="mt-3 text-lg text-slate-600">
+              Each planned set has a 50-question test, solutions and practice
+              questions, and a second 50-question test on the same topic. $15 to
+              work through on your own. Want a live review with me? Add 30
+              minutes for $40.
+            </p>
             <ul className="mt-4 space-y-1 text-lg font-semibold text-primary">
               <li>Algebra Intensive</li>
               <li>Advanced Algebra Intensive</li>
