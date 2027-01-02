@@ -131,7 +131,7 @@ const FifteenMinuteSessions = () => {
             </Button>
             <p className="mt-4">
               <a
-                href="https://1600sat.online/free-diagnostic#products"
+                href="https://1600sat.online/free-diagnostic"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-primary underline underline-offset-4"
